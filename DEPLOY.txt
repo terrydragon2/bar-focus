@@ -1,0 +1,142 @@
+BAR FOCUS — how to get it onto Dianne's phone (and run it anywhere)
+================================================================
+
+This is the little app I built for you, love. Don't stress about the setup —
+just follow whichever section fits, and you'll be running in a few minutes.
+
+Bar Focus is a single folder of static files. It works three ways:
+  (A) Double-click index.html on a desktop (file://).
+  (B) Host the folder on GitHub Pages (free, installable PWA).
+  (C) Host the folder on Netlify (free, installable PWA, drag-and-drop).
+
+Everything is OFFLINE: after the first load there is no network use at all.
+All paths are relative, so the SAME folder works at file:///.../index.html
+and at https://.../bar-focus/ — you don't have to edit anything.
+
+----------------------------------------------------------------
+(A) JUST OPEN IT ON A LAPTOP  (quickest)
+----------------------------------------------------------------
+1. Keep the whole "bar-focus" folder together (don't move files out of it).
+2. Double-click index.html. It opens in your default browser.
+   - The service worker / "Install" prompt only appears over http(s),
+     but the app itself is fully functional from file://.
+   - Card review uses cards.seed.js automatically on file:// (the fetch of
+     cards.seed.json is a no-op on file://, so the .js fallback is used).
+
+----------------------------------------------------------------
+(B) GITHUB PAGES  (best for "add to Home Screen" on iPhone/iPad)
+----------------------------------------------------------------
+1. Make a free GitHub account. Create a new PUBLIC repository, e.g. "bar-focus".
+2. Upload the CONTENTS of this bar-focus folder to the repo
+   (index.html must sit at the repo root, OR inside a folder you point Pages at).
+   - Easiest: on the repo page, "Add file" -> "Upload files" -> drag every file
+     in this folder (including the icons folder) -> Commit.
+3. Repo -> Settings -> Pages:
+   - "Build and deployment" -> Source: "Deploy from a branch".
+   - Branch: main, folder: / (root). Save.
+4. Wait ~1 minute. Pages shows a URL like:
+   https://YOURNAME.github.io/bar-focus/
+5. Open that URL on the iPhone in Safari -> Share -> Add to Home Screen.
+
+----------------------------------------------------------------
+(C) NETLIFY  (drag-and-drop, no git)
+----------------------------------------------------------------
+1. Go to https://app.netlify.com/drop (free account).
+2. Drag the entire "bar-focus" folder onto the drop zone.
+3. Netlify gives you a URL like https://random-name.netlify.app/
+   (you can rename it in Site settings). Open it on the phone and install.
+
+----------------------------------------------------------------
+ADD TO HOME SCREEN  (iPhone 11 / iPad, Safari)
+----------------------------------------------------------------
+1. Open the hosted URL in Safari (not in an in-app browser).
+2. Tap the Share button (square with an up arrow).
+3. Scroll down -> "Add to Home Screen" -> "Add".
+4. Launch from the new "Bar Focus" icon: it opens full-screen (standalone).
+5. First launch online caches everything; after that it works with no signal.
+
+Then do the one-time phone setup in offline-help.html:
+  - Auto-Lock = Never while studying.
+  - Create the "Study" Focus. Turn it ON when you start a focus session and OFF
+    when you finish; the app reminds you both times.
+  - Add reminders.ics to Apple Calendar (the full daily plan, Jun 18 - Sep 13).
+    See the calendar steps just below.
+
+----------------------------------------------------------------
+THE REMINDERS CALENDAR  (reminders.ics)  +  how to remove it later
+----------------------------------------------------------------
+reminders.ics is her whole day as calendar events, Jun 18 - Sep 13, in
+Philippine time (+08): wake, prayer, Mass, every study block, exercise, meals,
+rest. Only the STUDY blocks (reviewer / Q&A / codal / Anki / lectures) buzz; the
+rest just show, so the phone isn't alerting all day. The early days already use
+her phased wake times (launch wk 6:00 + 9 AM Mass; Week 1 5:00; Jun 29+ 4:00),
+and the exam days (Sep 6/9/13) show only the sittings + "rest, no new material."
+There's also a nightly 9 PM "is Study Focus off for the night?" safety-net.
+
+ADD IT so it's trivial to remove (put it all in its own calendar):
+  1. Calendar app -> Calendars -> Add Calendar -> name it "Bar Focus".
+  2. Settings -> Apps -> Calendar -> Default Calendar -> set to "Bar Focus".
+  3. Open reminders.ics -> "Add All" (iOS Add-All drops events into the default
+     calendar, so they all land in Bar Focus).
+  4. Set Default Calendar back to what it was.
+
+REMOVE everything later (one tap):
+  Calendar -> Calendars -> tap the (i) next to "Bar Focus" -> Delete Calendar.
+  That clears every Bar Focus event and touches nothing else. To refresh after a
+  plan tweak: delete the calendar, then re-import the new reminders.ics.
+
+SUBSCRIBE instead (only if the app is hosted at a URL; read-only):
+  Settings -> Apps -> Calendar -> Add Account -> Other -> Add Subscribed Calendar
+  -> paste the link to reminders.ics. Remove later: Settings -> Calendar ->
+  Accounts -> Subscribed Calendars -> tap it -> Delete Account.
+
+Re-importing is safe: every event has a stable "barfocus-" id, so a re-import
+updates the same events instead of making duplicates.
+
+----------------------------------------------------------------
+NOTES
+----------------------------------------------------------------
+- Keep all files in the same folder; the app loads plan.js, fsrs.js,
+  cards.seed.js, app.js, anki.js, focus.js, theme.css, the icons, and the
+  service worker by RELATIVE path.
+- To publish an update, re-run "python _build_focus.py" and re-upload the
+  changed files. The service worker is versioned, so a refresh picks up the
+  new version. (Personal progress is stored separately and is NOT overwritten.)
+
+----------------------------------------------------------------
+BACKUP + CROSS-DEVICE SYNC (no server; manual, by AirDrop)
+----------------------------------------------------------------
+Each device keeps its own copy of progress (localStorage + the Anki review
+history in IndexedDB). There's no account/cloud by design, so it all works
+offline. To move progress between devices you Export from one and Import into
+the other. Export captures EVERYTHING: the checklists/calendar/coverage/weak
+areas/essays/streak/focus AND the Anki sched + revlog (her real review history).
+
+IMPORT DEFAULTS TO **MERGE** (union) -- it COMBINES the two devices and never
+wipes the one you're importing into. That matters because she uses different
+parts on different devices (checklists + Anki + focus on the iPhone, Q&A/essays
+on the MacBook, calendar on the iPad). Merge rules, in plain terms: any checklist
+box ticked on EITHER device stays ticked; weak areas + essays are unioned by id
+(latest edit wins on a tie); streak/focus take the higher numbers; Anki keeps the
+most-recent card state per card and unions the review log with no duplicates.
+A bad or unrelated file shows an error and changes nothing. There's also a
+"Replace instead (advanced)" option behind a confirm for the rare full overwrite.
+
+AirDrop, both directions (MacBook = her laptop):
+  iPhone/iPad -> Mac:
+    1. App -> Settings -> Export backup -> Share sheet -> AirDrop -> the Mac.
+    2. The file lands in the Mac's Downloads.
+    3. App on the Mac -> Settings -> Import (Merge) -> pick the file.
+  Mac -> iPhone/iPad:
+    1. App on the Mac -> Export backup (downloads a .json into Downloads).
+    2. Finder: right-click the file -> Share -> AirDrop -> the iPhone/iPad.
+    3. Accept it on the phone/iPad (save to Files), open the PWA ->
+       Settings -> Import (Merge) -> pick the file.
+  Make sure AirDrop is ON (Control Center) + Bluetooth/Wi-Fi on both. Same Apple
+  ID is not required. (The installed iOS PWA can be flaky with plain downloads,
+  so Export uses the Web Share sheet there; a "Copy backup" button is a third
+  fallback -- it puts the JSON on the clipboard to paste into Notes/Files.)
+
+Tip: before a big import you can Export on the receiving device first as a
+safety copy. Because the default is Merge, you can sync the devices together as
+often as you like without losing anything.

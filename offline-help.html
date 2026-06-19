@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1B2230">
+<title>Bar Focus — Setup &amp; Offline Help</title>
+<link rel="stylesheet" href="./theme.css">
+</head>
+<body>
+
+<header class="bf-top"><div class="appwrap">
+<p class="brand">Bar Focus<span class="dot">.</span> · Setup &amp; offline help</p>
+</div></header>
+<main class="bf-main"><div class="appwrap">
+
+<div class="cardbox">
+  <h2 style="margin-top:0">Make it feel like an app (and work with no signal)</h2>
+  <p class="subtle">Once Bar Focus loads the first time, hindi na nito kailangan ng internet ulit — promise. A few one-time settings make it open like a real app, keep the screen from sleeping mid-review, and quiet the distractions habang nag-aaral ka. Here’s how, love.</p>
+</div>
+
+<div class="cardbox">
+  <h3>1 · Add to Home Screen (install it)</h3>
+  <p><strong>iPhone / iPad (Safari):</strong> open the app, tap the <em>Share</em> button (the square with an up-arrow), scroll down, tap <em>Add to Home Screen</em>, then <em>Add</em>. Launch it from the new icon — it opens full-screen, no address bar.</p>
+  <p><strong>Desktop Chrome:</strong> click the install icon in the address bar (or ⋮ menu → <em>Install Bar Focus</em>). You can also just double-click <code>index.html</code>.</p>
+  <p class="subtle">Your progress is saved inside this browser/app. Use <em>Export backup</em> from Settings now and then; <em>Import (Merge)</em> brings a backup back in (a bad file never wipes your data). There’s a whole section below on moving progress between your iPhone, iPad, and the MacBook.</p>
+</div>
+
+<div class="cardbox">
+  <h3>2 · Auto-Lock = Never (so the screen doesn’t sleep mid-review)</h3>
+  <p><strong>iPhone / iPad:</strong> Settings → Display &amp; Brightness → <em>Auto-Lock</em> → <em>Never</em> while you study. Set it back to 30 seconds or 1 minute afterward to save battery.</p>
+  <p class="subtle">There’s no reliable offline “keep awake” API on iOS Safari, so this manual toggle is the dependable way.</p>
+</div>
+
+<div class="cardbox">
+  <h3>3 · One-time iOS “Study” Focus (block distractions)</h3>
+  <p>Optional ’to, but it really helps. Set up a Focus once, then turn it <strong>on when you start a study session and off the moment you finish</strong> — so your phone is normal the rest of the day. The app reminds you both times (more on that just below).</p>
+  <ol>
+    <li><strong>Settings → Focus → +</strong> (top right) → <em>Custom</em>. Name it <em>“Study”</em>, pick the book icon.</li>
+    <li><strong>Allowed notifications:</strong> add only what you truly need (e.g. Phone for family). Silence everything else.</li>
+    <li><strong>Home Screen:</strong> optionally show a page that has only Bar Focus, Anki, and your reviewer.</li>
+    <li><strong>On at the start, off at the end.</strong> Flip it on from Control Center when a focus session begins, and off when it ends. Bar Focus shows you a little reminder each time so you don’t have to remember.</li>
+  </ol>
+  <p class="subtle">Apple changes the exact menu wording between iOS versions; the path is always Settings → Focus.</p>
+</div>
+
+<div class="cardbox">
+  <h3>4 · When to turn it on and off</h3>
+  <p>You’re not stuck in Focus all day. The rhythm is simple:</p>
+  <ul>
+    <li><strong>Start a focus session</strong> in the Focus tab → Bar Focus reminds you to <em>turn your Study Focus on</em>.</li>
+    <li><strong>Finish (or stop) the session</strong> → it reminds you to <em>turn it off and unblock your apps</em>, so you can check messages between blocks.</li>
+  </ul>
+  <p>That keeps distractions out while you’re actually studying and gives you your phone back in between. The calendar below also drops a quiet 9 PM check, just in case you ever forget to switch it off — but with the in-app reminders you’ll rarely need it.</p>
+</div>
+
+<div class="cardbox">
+  <h3>5 · Moving progress between your phone, iPad, and the MacBook (AirDrop)</h3>
+  <p>Gamit mo ang app sa ilang devices — checklists on your iPhone, the Q&amp;A and essays on the MacBook, Anki on your iPhone, the calendar on your iPad, focus on both. Each device keeps its own copy (there’s no account or cloud — that’s on purpose, so it works offline). When you want them to catch up to each other, you export from one and import into the other. <strong>Import always MERGES by default</strong>, so it <em>combines</em> the two — nothing on the device you’re importing into gets wiped.</p>
+
+  <h4>From your iPhone or iPad → the MacBook</h4>
+  <ol>
+    <li>In the app, open <strong>Settings → Export backup</strong>. On the iPhone/iPad the Share sheet pops up.</li>
+    <li>Tap <strong>AirDrop</strong>, then tap your <strong>MacBook</strong>.</li>
+    <li>The file lands in the Mac’s <strong>Downloads</strong> folder.</li>
+    <li>Open Bar Focus on the Mac → <strong>Settings → Import (Merge)</strong> → pick that file. Done — the Mac now has both devices’ progress.</li>
+  </ol>
+
+  <h4>From the MacBook → your iPhone or iPad</h4>
+  <ol>
+    <li>In the app on the Mac, tap <strong>Export backup</strong> — it downloads a <code>.json</code> file (look in Downloads).</li>
+    <li>In <strong>Finder</strong>, right-click that file → <strong>Share → AirDrop</strong> → tap your iPhone/iPad.</li>
+    <li>On the phone/iPad, <strong>accept</strong> it. iOS will ask which app to open it with — you can just save it to Files.</li>
+    <li>Open the Bar Focus app → <strong>Settings → Import (Merge)</strong> → pick the file. Both devices’ progress is now combined.</li>
+  </ol>
+
+  <p class="subtle">For AirDrop to show up: turn <strong>AirDrop on</strong> in Control Center and keep <strong>Bluetooth + Wi-Fi on</strong> on both devices. You don’t need the same Apple ID. If the iPhone’s plain download ever acts up inside the installed app, that’s exactly why Export uses the Share sheet — and there’s also a <strong>Copy backup</strong> button that puts the whole thing on your clipboard so you can paste it into Notes and send it however you like.</p>
+
+  <div class="muted-note">
+    <p style="margin:0"><strong>A habit worth keeping:</strong> Import defaults to <em>Merge</em> so you really can’t lose work by importing — but before a big import, it’s never a bad idea to tap <em>Export backup</em> on the receiving device first as a safety copy. There’s also a <em>Replace instead (advanced)</em> option if you ever truly want one device to overwrite another, but you almost never want that — it asks you to confirm first because it throws away whatever was there.</p>
+  </div>
+</div>
+
+<div class="cardbox">
+  <h3>6 · Your whole day on the calendar (and how to wipe it if you want)</h3>
+  <p><a href="./reminders.ics" download>Download reminders.ics</a> and add it to Apple Calendar. ’Yan ang buong araw mo from Jun 18 to Sep 13, in Philippine time: wake, mental prayer, Mass, the reviewer and Q&amp;A and codal and Anki blocks, exercise, meals, all of it. Only the <strong>study blocks buzz</strong> (a little alert when each one starts). Prayer, meals, exercise, and rest just sit on the calendar quietly so you can see the shape of the day without your phone going off all the time. There’s also a quiet <strong>9 PM “is Study Focus off for the night?”</strong> nudge, just in case.</p>
+  <p>The early days already have your real wake times baked in: the launch week (Jun 18–21) uses the 6 AM wake and the 9 AM Mass, Week 1 (Jun 22–28) uses the 5 AM wake, and from Jun 29 on it’s the full 4 AM schedule. Exam days (Sep 6, 9, 13) just show the sittings and a reminder to rest, no new material.</p>
+
+  <h4>Add it so it’s easy to remove later</h4>
+  <p>Here’s the trick so you can pull all of it off in one tap if you ever change your mind. Put everything in its own calendar:</p>
+  <ol>
+    <li>Open the <strong>Calendar</strong> app → <em>Calendars</em> (bottom) → <em>Add Calendar</em> → <em>Add Calendar</em>. Name it <strong>Bar Focus</strong>.</li>
+    <li>Go to <strong>Settings → Apps → Calendar → Default Calendar</strong> and set it to <strong>Bar Focus</strong> for now.</li>
+    <li>Open <code>reminders.ics</code> (tap the file) → <strong>Add All</strong>. iOS drops “Add All” events into your default calendar, so they all land in Bar Focus.</li>
+    <li>Switch your Default Calendar back to whatever it was before.</li>
+  </ol>
+
+  <h4>Want it gone? One tap.</h4>
+  <p><strong>Calendar → Calendars → tap the ⓘ next to “Bar Focus” → Delete Calendar.</strong> That removes every Bar Focus event at once and leaves the rest of your calendar untouched. If you ever want to refresh them (say I tweak the plan), delete the calendar and re-import.</p>
+
+  <h4>Or subscribe instead (if it’s hosted online)</h4>
+  <p>If you’d rather not import a file, and the app’s hosted at a web address, you can subscribe to the calendar read-only: <strong>Settings → Apps → Calendar → Add Account → Other → Add Subscribed Calendar</strong>, then paste the link to <code>reminders.ics</code>. To get rid of it later it’s the same one-tap deal: <em>Settings → Calendar → Accounts → Subscribed Calendars → tap it → Delete Account</em>. Subscribed means you can’t edit the events, which is fine since they don’t change much.</p>
+  <p class="subtle">All times are Philippine time (+08). They’re plain calendar alerts. Once they’re in, no app or internet is needed.</p>
+</div>
+
+<div class="cardbox">
+  <h3>If it ever looks blank or out of date</h3>
+  <p class="subtle">Huwag mag-panic kung ganito — it’s an easy fix:</p>
+  <ul>
+    <li>Pull down to refresh once (online) to let the latest version cache.</li>
+    <li>On desktop you can hard-reload (Ctrl/Cmd+Shift+R).</li>
+    <li>Your saved progress lives separately from the app files, so updating the app never erases it.</li>
+  </ul>
+  <p><a href="./index.html">← Back to Bar Focus</a></p>
+</div>
+
+</div></main>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1B2230">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Bar Focus">
+<title>Bar Focus — Dianne</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-180.png">
+<link rel="stylesheet" href="./theme.css">
+</head>
+<body>
+<header class="bf-top"><div class="appwrap"><p class="brand">Bar Focus<span class="dot">.</span></p><span class="cd-mini" id="cd-mini"></span><a class="help-link" href="./offline-help.html">Setup &amp; help</a></div></header>
+<nav class="bf-tabs" role="tablist" aria-label="Sections"><div class="appwrap" id="bf-nav"></div></nav>
+<main class="bf-main"><div class="appwrap" id="bf-panels"></div></main>
+<noscript><div class="appwrap" style="padding:20px"><div class="cardbox"><h3>JavaScript is required</h3><p>Bar Focus runs entirely in your browser. Please enable JavaScript to use it.</p></div></div></noscript>
+<script src="./plan.js"></script>
+<script src="./fsrs.js"></script>
+<script>
+(function(){if(location.protocol==='file:'){document.write('<script src="./cards.seed.js"><\/script>');}})();
+</script>
+<script src="./app.js"></script>
+<script src="./anki.js"></script>
+<script src="./focus.js"></script>
+<script>
+(function(){
+  if('serviceWorker' in navigator && location.protocol.indexOf('http')===0){
+    window.addEventListener('load',function(){
+      navigator.serviceWorker.register('./serviceworker.js').catch(function(){});
+    });
+  }
+})();
+</script>
+</body>
+</html>
