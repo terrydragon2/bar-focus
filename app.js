@@ -144,7 +144,20 @@ function subjCss(key){return KEYS[key]||('s-'+key);}
 function horariumFor(iso){
   var d=isoToDate(iso).getDay(); // 0 Sun .. 6 Sat
   var H=PLAN.horaria||{};
-  if(d===0)return {name:'Sunday', rows:H.sun||[]};
+  if(d===0){
+    // 3-way Sunday routing rule (§4 of the blueprint)
+    var rs=PLAN.rest_sundays||[];
+    var ss=PLAN.study_sun_start||'';
+    var sunRows;
+    if(rs.indexOf(iso)>=0){
+      sunRows=H.sun_off||[];            // Aug 2 — truly off (zero study rows)
+    }else if(ss&&iso<ss){
+      sunRows=H.sun_rest||[];           // historical light Sundays (before Jul 20)
+    }else{
+      sunRows=H.sun||[];                // study Sundays (Jul 20+, except Aug 2)
+    }
+    return {name:'Sunday', rows:sunRows};
+  }
   if(d===6)return {name:'Saturday', rows:H.sat||[]};
   return {name:'Weekday (Mon–Fri)', rows:H.weekday||[]};
 }
@@ -183,6 +196,11 @@ function locate(iso){
 function isRefreshDay(loc){return !!(loc&&loc.kind==='exam'&&loc.examInfo&&loc.examInfo.kind==='refresh');}
 function isExamDay(loc){return !!(loc&&loc.kind==='exam'&&loc.examInfo&&loc.examInfo.kind==='exam');}
 function hasRoutine(loc){return !!loc&&(loc.kind==='week'||loc.kind==='launch'||isRefreshDay(loc));}
+// Zero-study-row guard: when a horarium has no study-type rows (e.g. SUN_OFF on Aug 2),
+// suppress the celebration card and the day-done auto-toggle. allBlocksDone() already
+// returns false for empty studyRowIdxs, but this makes the intent explicit and ensures
+// the horarium block itself isn't shown as checkable progress on a pure-rest day.
+function horariumHasStudyRows(rows){return studyRowIdxs(rows||[]).length>0;}
 // Per-phase wake note. The shared weekday horarium hardcodes wake 4:00 / Mass 6:30, but
 // the wake is phased in. So on launch days and Week 1 we show a short line reconciling the
 // real wake time for that phase (Week 2 onward already matches the horarium, so no note).
@@ -542,10 +560,32 @@ function renderHgrid(rows,withNow,iso,loc){
       var blab=el('label','chk');blab.style.alignItems='flex-start';
       var bcb=el('input');bcb.type='checkbox';bcb.checked=!!dmap[i];
       bcb.addEventListener('change',function(){
+        var wasFirstCheck=(bcb.checked&&studyRowIdxs(rows).every(function(idx){return idx===i||!dmap[idx];}));
         dmap[i]=bcb.checked;
         // mirror BOTH directions: ticking the last block marks the day done; un-ticking
         // any block clears the day-done + its milestone (kept in sync with the Calendar).
         if(loc&&loc.kind==='week')setDayDone(loc,allBlocksDone(iso,rows));
+        // Prayer surfacing (D6 / item 5): on the day's FIRST study-block check-off,
+        // if prayers aren't off and haven't shown today, surface the before-prayer.
+        // Works for both 'session' and 'daily' modes (deduped by lastShownDay for 'daily').
+        if(wasFirstCheck){
+          var ps=prayerState();
+          if(ps.mode!=='off'&&ps.lastShownDay!==ankiDayISO()){
+            markPrayerShown();
+            save();
+            var pr=PLAN.prayers||{};
+            var overlay=el('div');overlay.style.cssText='position:fixed;inset:0;z-index:220;background:rgba(20,24,32,.55);display:flex;align-items:center;justify-content:center;padding:20px;';
+            var inner=el('div');inner.style.cssText='background:var(--card);border-radius:14px;max-width:480px;width:100%;padding:22px 22px 18px;box-shadow:0 12px 40px rgba(0,0,0,.3);max-height:90vh;overflow-y:auto;';
+            inner.appendChild(prayerCard(pr.before));
+            var closeBtn=el('button','btn primary','Begin studying →');closeBtn.style.width='100%';closeBtn.style.marginTop='10px';
+            closeBtn.addEventListener('click',function(){document.body.removeChild(overlay);renderTab('today');});
+            inner.appendChild(closeBtn);overlay.appendChild(inner);
+            overlay.addEventListener('click',function(ev){if(ev.target===overlay){document.body.removeChild(overlay);renderTab('today');}});
+            document.body.appendChild(overlay);
+            try{closeBtn.focus();}catch(e){}
+            return; // render will happen after overlay close
+          }
+        }
         save();renderTab('today');
       });
       var btxt=el('span');btxt.appendChild(el('span','bt',r[2]));if(r[3])btxt.appendChild(el('span','note',r[3]));
@@ -606,8 +646,12 @@ function backupFilename(){return 'bar-focus-progress-'+todayISO()+'.json';}
 // Order: navigator.share(files) -> Blob + <a download> -> (Copy is a separate
 // button). Everything is guarded; export never throws.
 function exportBackup(){
+  // Record the export day so the weekly backup nudge can track how long since the last export
+  if(!STATE.ext)STATE.ext={};
+  STATE.ext.lastExportDay=ankiDayISO();
+  saveNow();
   buildBackup().then(function(backup){
-    var json;try{json=JSON.stringify(backup,null,2);}catch(e){toast('Couldn’t build the backup just now — try again.',{ms:3500});return;}
+    var json;try{json=JSON.stringify(backup,null,2);}catch(e){toast("Couldn’t build the backup just now — try again.",{ms:3500});return;}
     var fname=backupFilename();
     // 1) Web Share with a File (best on iPhone/iPad: tap -> Share sheet -> AirDrop)
     try{
@@ -1129,7 +1173,11 @@ var BF={
   weakDueToday:weakDueToday,
   // prayer API (focus.js renders the session bookends per the prayer contract)
   prayerMode:prayerMode, setPrayerMode:setPrayerMode,
-  shouldShowPrayer:shouldShowPrayer, markPrayerShown:markPrayerShown
+  shouldShowPrayer:shouldShowPrayer, markPrayerShown:markPrayerShown,
+  // Finder prefill: set by the Essay tab's "Find the exact provision →" button;
+  // consumed-and-cleared by anki.js render() in both the .then and .catch branches
+  // of ensureSeeded(). Shape: {q:<query string>, subj:<8-key subject key>} or null.
+  finderPrefill:null
 };
 window.BF=BF;
 // keep BF.state pointing at the live object after load()/import swaps it.
@@ -1239,25 +1287,42 @@ function renderToday(root){
     // values come straight from the plan's phase-in text — nothing fabricated. (#11.)
     var wh=wakeHintFor(loc,iso);
     if(wh){var wn=el('p','subtle');wn.style.margin='0 0 10px';wn.textContent=wh;hor.appendChild(wn);}
-    var fc=furthestContiguous(iso,hp.rows);
-    var dp=el('div','dayprog');
-    var lab=el('div','lab');lab.appendChild(el('span',null,'Sequential progress'));lab.appendChild(el('span',null,fc.done+' / '+fc.total+' blocks'));
-    dp.appendChild(lab);
-    var bar=el('div','pbar gold');var fi=el('i');fi.style.width=(fc.total?Math.round(100*fc.done/fc.total):0)+'%';bar.appendChild(fi);dp.appendChild(bar);
-    hor.appendChild(dp);
-    var tip=el('p','subtle');tip.textContent='Tick each block as you finish it, isa-isa lang — the bar follows your longest unbroken run. Tick them all and today shows done on the Calendar. Konti na lang!';
-    hor.appendChild(tip);
+    // Progress bar + tip only when the horarium has study rows (not on pure-rest days like SUN_OFF)
+    if(horariumHasStudyRows(hp.rows)){
+      var fc=furthestContiguous(iso,hp.rows);
+      var dp=el('div','dayprog');
+      var lab=el('div','lab');lab.appendChild(el('span',null,'Sequential progress'));lab.appendChild(el('span',null,fc.done+' / '+fc.total+' blocks'));
+      dp.appendChild(lab);
+      var bar=el('div','pbar gold');var fi=el('i');fi.style.width=(fc.total?Math.round(100*fc.done/fc.total):0)+'%';bar.appendChild(fi);dp.appendChild(bar);
+      hor.appendChild(dp);
+      var tip=el('p','subtle');tip.textContent='Tick each block as you finish it, isa-isa lang — the bar follows your longest unbroken run. Tick them all and today shows done on the Calendar. Konti na lang!';
+      hor.appendChild(tip);
+    }
     hor.appendChild(renderHgrid(hp.rows,true,iso,loc));   // withNow + checkable, week-day only
     root.appendChild(hor);
   }
 
   // end-of-day celebration — on any routine day (week, launch, refresh) once every
-  // study block is ticked. (USER-REPORTED #12.)
-  if(hasRoutine(loc)&&allBlocksDone(iso,hp.rows)){
+  // study block is ticked. The zero-study-row guard suppresses celebration on days
+  // whose horarium has no study rows (e.g. SUN_OFF on Aug 2). (USER-REPORTED #12.)
+  if(hasRoutine(loc)&&horariumHasStudyRows(hp.rows)&&allBlocksDone(iso,hp.rows)){
     if(!STATE.celebrated[iso]){STATE.celebrated[iso]=true;bumpStreakForToday();save();}
     var cel=el('div','celebrate');
     cel.appendChild(el('div','big','Tapos na for today ✓'));
-    cel.appendChild(el('div','sm','Every block, ticked off. Ang galing mo talaga, love — sobrang proud ako. Bukas is already set up for you, so go rest now. You earned it.'));
+    cel.appendChild(el('div','sm','Every block, ticked off. Ang galing mo talaga, love — sobrang proud ako. Bukas is already set up for you.'));
+    // S6: basis-drill line inserted BEFORE the "go rest now" close-out (optional framing)
+    cel.appendChild(el('div','sm','• Kung may gas ka pa — one more win: sabihin mo nang malakas ang exact words ng 3 provisions from today, tapos i-check mo sa Finder.'));
+    cel.appendChild(el('div','sm','Go rest now. You earned it.'));
+    // After-prayer joins the celebration (D6 / item 5): reuse prayerCard; only if shown today
+    var ps2=prayerState();
+    if(ps2.mode!=='off'&&ps2.lastShownDay===ankiDayISO()){
+      var pr2=PLAN.prayers||{};
+      if(pr2.after){
+        var prsep=el('div');prsep.style.cssText='border-top:1px solid var(--line);margin:14px 0 10px;';
+        cel.appendChild(prsep);
+        cel.appendChild(prayerCard(pr2.after));
+      }
+    }
     root.insertBefore(cel,root.children[1]); // just under the toolbar
   }
 
@@ -1568,7 +1633,20 @@ function renderEssay(root){
    ['application','Application (apply rule to facts)'],['conclusion','Conclusion']].forEach(function(p){
     var blk=el('div','ans-block');blk.appendChild(el('label',null,p[1]));
     var ta=el('textarea');ta.rows=p[0]==='answer'?3:4;ta.addEventListener('input',function(){updateWordCount();scheduleEssaySave();});
-    essayEls.panes[p[0]]=ta;blk.appendChild(ta);abox.appendChild(blk);
+    essayEls.panes[p[0]]=ta;blk.appendChild(ta);
+    // Under the Basis pane: handoff button to the Provision Finder (S5)
+    if(p[0]==='basis'){
+      var findBtn=el('button','btn sm','Find the exact provision →');
+      findBtn.style.marginTop='6px';
+      findBtn.addEventListener('click',function(){
+        var q=(essayEls.panes.basis&&essayEls.panes.basis.value.trim())||firstPromptLine();
+        var subj=(essayEls.subject&&essayEls.subject.value)||'';
+        BF.finderPrefill={q:q,subj:subj};
+        go('anki');
+      });
+      blk.appendChild(findBtn);
+    }
+    abox.appendChild(blk);
   });
   var wc=el('div','wc');essayEls.wc=wc;abox.appendChild(wc);
   var saveBtn=el('button','btn primary','Save attempt');saveBtn.addEventListener('click',function(){saveEssayAttempt(true);});
@@ -1768,6 +1846,31 @@ function bootCountdown(){
   else if(dayDiff(todayISO(),LAST_EXAM)>0){t.appendChild(el('b',null,'The bar is done'));}  // past Day 3 — matches Today's done card
   else{t.appendChild(el('b',null,'Bar in progress'));}                                         // between Day 1 and Day 3
 }
+// Weekly backup nudge — fires once per anki-day, on boot. Never-exported gets a
+// "start the habit" message (saying "it's been a week" would be false on a fresh
+// install); 7+ days since the last export gets the S7 "been a week" message.
+// Guards with lastBackupNudgeDay so it shows once per day max.
+function checkBackupNudge(){
+  var today=ankiDayISO();
+  var ext=STATE.ext||{};
+  if(ext.lastBackupNudgeDay===today)return;  // already nudged today
+  var lastExport=ext.lastExportDay||null;
+  var msg=null;
+  if(!lastExport){
+    msg='Quick habit, love: Settings → Export, then AirDrop it over — two minutes and your progress is backed up.';
+  }else if(dayDiff(today,lastExport)>=7){
+    msg='It\'s been a week since your last backup, love — go to Settings → Export, then AirDrop it over. Two minutes and you\'re totally covered.';
+  }
+  if(msg){
+    if(!STATE.ext)STATE.ext={};
+    STATE.ext.lastBackupNudgeDay=today;
+    save();
+    // Defer the toast so it doesn't fight with the initial render
+    setTimeout(function(){
+      toast(msg,{ms:6000});
+    },1500);
+  }
+}
 function boot(){
   _navEl=$('#bf-nav');_panelsEl=$('#bf-panels');
   load();syncBFState();
@@ -1776,6 +1879,7 @@ function boot(){
   rebuildTabBar();
   bootCountdown();
   go(STATE.ui&&STATE.ui.activeTab||'today');
+  checkBackupNudge();
   // let partner modules that registered before/after boot get rendered
   document.dispatchEvent(new Event('bf:ready'));
 }

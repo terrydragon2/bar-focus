@@ -102,6 +102,7 @@ NOTES
 - To publish an update, re-run "python _build_focus.py" and re-upload the
   changed files. The service worker is versioned, so a refresh picks up the
   new version. (Personal progress is stored separately and is NOT overwritten.)
+- After a plan update: refresh the app once while you’re online. For the alarms, delete the ‘Bar Focus’ calendar and re-import the new reminders.ics — subscribed calendars update on their own. Two safety notes: do a quick Settings → Export backup before updating (two minutes, zero risk), and never delete the app icon itself — deleting the app is the one thing that can wipe saved progress on an iPhone; a plain refresh never touches it.
 
 ----------------------------------------------------------------
 BACKUP + CROSS-DEVICE SYNC (no server; manual, by AirDrop)

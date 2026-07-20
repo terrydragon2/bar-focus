@@ -450,6 +450,32 @@ select{cursor:pointer}
 .bf-anki-rate-4:hover{background:#243a5f;color:#fff}
 @media (min-width:520px){.bf-anki-rate{grid-template-columns:repeat(4,1fr)}}
 
+/* ============================================================= PROVISION FINDER (anki.js)
+   CSS class contract (both sides code to it blind):
+   finder card=.bf-finder, controls row=.bf-finder-controls, input=.bf-finder-q,
+   result list=.bf-finder-results, result row=.bf-finder-row, subject/meta=.bf-finder-meta,
+   front=.bf-finder-front, back=.bf-finder-back, count line=.bf-finder-count;
+   buttons reuse existing .btn.sm */
+.bf-finder{background:var(--card);border:1px solid var(--line-2);border-radius:12px;padding:18px 18px;margin:0 0 16px}
+.bf-finder h2,.bf-finder h3{margin-top:0}
+.bf-finder-subtitle{color:var(--ink-2);font-size:13.5px;margin:2px 0 14px}
+.bf-finder-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+.bf-finder-q{flex:1;min-width:160px;font-family:var(--font-body);font-size:15px;color:var(--ink);background:var(--card);border:1px solid var(--line-2);border-radius:8px;padding:8px 10px}
+.bf-finder-results{margin:8px 0 0;border-top:1px solid var(--line);padding-top:8px}
+.bf-finder-count{font-family:var(--font-mono);font-size:11.5px;color:var(--ink-3);margin:4px 0 8px}
+.bf-finder-row{border:1px solid var(--line-2);border-radius:10px;padding:12px 14px;margin:0 0 8px;background:var(--paper)}
+.bf-finder-meta{display:flex;align-items:center;gap:8px;margin:0 0 6px;flex-wrap:wrap}
+.bf-finder-front{font-family:var(--font-display);font-size:15px;font-weight:500;color:var(--ink);margin:0 0 4px;line-height:1.5}
+.bf-finder-back{font-family:var(--font-display);font-size:13.5px;color:var(--ink-2);line-height:1.55;margin:0 0 8px;white-space:pre-wrap;word-break:break-word}
+.bf-finder-row-btns{display:flex;gap:6px;flex-wrap:wrap}
+
+/* ============================================================= ANKI HEALTH STRIP (anki.js)
+   health strip=.bf-health, item=.bf-health-item, number=.bf-health-num, label=.bf-health-lbl */
+.bf-health{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 0}
+.bf-health-item{background:var(--paper);border:1px solid var(--line-2);border-radius:9px;padding:9px 13px;min-width:100px;flex:1}
+.bf-health-num{font-family:var(--font-mono);font-size:20px;color:var(--ink);font-weight:500;line-height:1}
+.bf-health-lbl{font-size:11px;color:var(--ink-3);margin-top:4px}
+
 @media (max-width:760px){
   .prog-line{grid-template-columns:92px 1fr 48px}
   .cov-row{grid-template-columns:1fr}
@@ -460,6 +486,8 @@ select{cursor:pointer}
   .bf-anki-card{padding:20px 16px 18px;border-radius:14px}
   .bf-anki-front{font-size:19px}
   .bf-anki-back{font-size:16.5px}
+  .bf-finder-controls{flex-direction:column;align-items:stretch}
+  .bf-finder-q{min-width:0}
 }
 @media print{nav.bf-tabs{display:none}.toolbar{display:none}}
 

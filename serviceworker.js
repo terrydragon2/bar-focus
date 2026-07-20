@@ -3,7 +3,7 @@
    hash of those assets, so re-running the build after any file changes bumps
    the cache automatically and the SW re-precaches on next load.
    Registered only over http(s); on file:// the app runs without a SW. */
-var CACHE='bar-focus-v1-4fc1aeaabfb7';
+var CACHE='bar-focus-v1-873ef67aa568';
 var ASSETS=["./", "./index.html", "./theme.css", "./plan.js", "./fsrs.js", "./cards.seed.js", "./cards.seed.json", "./app.js", "./anki.js", "./focus.js", "./manifest.webmanifest", "./offline-help.html", "./icons/icon-180.png", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-512-maskable.png"];
 self.addEventListener('install',function(e){
   self.skipWaiting();

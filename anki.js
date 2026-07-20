@@ -138,23 +138,25 @@
   // dailyCeiling(dateISO, subj) — LOCAL mirror of the plan taper.
   //
   //   Bands come from __PLAN__.taper.bands = [[startISO,endISO,perDay], …] and are
-  //   applied inclusively. Per the plan:
+  //   applied inclusively. Per the plan (re-dated by the Jul-20 reality reset):
   //     <2026-06-22            -> 0        (plan hasn't started)
   //     2026-06-22 .. 07-12    -> 65
-  //     2026-07-13 .. 08-09    -> 35
-  //     2026-08-10 .. 08-16    -> 25
-  //     2026-08-17 .. 08-23    -> 17
+  //     2026-07-13 .. 07-19    -> 35       (history: that week actually ran at 35)
+  //     2026-07-20 .. 08-09    -> 40
+  //     2026-08-10 .. 08-23    -> 30
   //     >2026-08-23            -> 0 (general)  BUT Day-3 decks (crim/rem/eth) may run
-  //                                            new to 2026-08-30 at the last band rate.
+  //                                            new to 2026-08-30 at the last band's
+  //                                            rate (now 30 by data — no logic change).
   //   The 60-minute timer is the REAL cap; this is the ceiling on NEW cards only.
   //
   //   Literal fallback bands mirror the contract if __PLAN__.taper.bands is absent.
+  //   Keep these HAND-SYNCED with _plan_data.TAPER_BANDS (anki.js has no build step).
   // ---------------------------------------------------------------------------
   var FALLBACK_BANDS = [
     ['2026-06-22', '2026-07-12', 65],
-    ['2026-07-13', '2026-08-09', 35],
-    ['2026-08-10', '2026-08-16', 25],
-    ['2026-08-17', '2026-08-23', 17]
+    ['2026-07-13', '2026-07-19', 35],
+    ['2026-07-20', '2026-08-09', 40],
+    ['2026-08-10', '2026-08-23', 30]
   ];
   function bands() {
     var b = TAPER.bands;
@@ -181,7 +183,7 @@
     // Past every band (i.e. after the general stop): general subjects get 0, but
     // Day-3 decks may keep taking new cards through STOP_DAY3 at the last band's rate.
     if (subj && isDay3(subj) && dateISO > STOP_GENERAL && dateISO <= STOP_DAY3) {
-      // use the final (smallest) band rate as the Day-3 continuation rate (17/day).
+      // use the final (smallest) band rate as the Day-3 continuation rate (now 30/day).
       var B = bands();
       var last = B.length ? B[B.length - 1] : null;
       var rate = last ? +last[2] : 0;
@@ -1032,6 +1034,233 @@
   }
 
   // ===========================================================================
+  // PROVISION FINDER — search her own 11,340 codal cards for the exact words.
+  //
+  //   Her #1 gap is producing the exact language of a legal basis (great intuition,
+  //   fuzzy wording). This searches ONLY her deck (no fabricated content) so she can
+  //   look up the codal's own phrasing, copy it, or log it to the Weak ladder as a
+  //   drill. Depends ONLY on loadSeed() (the same seed the reviewer/Numbers use) —
+  //   NOT on IndexedDB — so it works on file:// via window.__CARDS__ and even when
+  //   the IDB seed failed (that's why render() draws it in BOTH branches).
+  // ===========================================================================
+  // Lazy one-time search index built from the seed. Shape per entry:
+  //   { id, subj, seq, hy, frontText, backText, hay }
+  // hay is the lower-cased (front+' '+back) stripped text for token substring match.
+  var _finderIndexP = null;         // memoised Promise (build once per session)
+  function finderIndex() {
+    if (_finderIndexP) return _finderIndexP;
+    _finderIndexP = loadSeed().then(function (seed) {
+      var out = [];
+      if (!seed || !Array.isArray(seed.cards)) return out;
+      var fields = seed.fields || ['id', 'subj', 'seq', 'hy', 'front', 'back'];
+      var iId = fields.indexOf('id'), iSubj = fields.indexOf('subj'), iSeq = fields.indexOf('seq'),
+          iHy = fields.indexOf('hy'), iFront = fields.indexOf('front'), iBack = fields.indexOf('back');
+      var rows = seed.cards;
+      for (var i = 0; i < rows.length; i++) {
+        var r = rows[i];
+        var ft = stripHtml(r[iFront]);
+        var bt = stripHtml(r[iBack]);
+        out.push({
+          id: r[iId],
+          subj: r[iSubj] || '',
+          seq: +r[iSeq] || 0,
+          hy: r[iHy] ? 1 : 0,
+          frontText: ft,
+          backText: bt,
+          hay: (ft + ' ' + bt).toLowerCase()
+        });
+      }
+      return out;
+    }).catch(function () { return []; });
+    return _finderIndexP;
+  }
+
+  // Copy text to the clipboard, OFFLINE-SAFE: try the async Clipboard API, but fall
+  // back to a hidden <textarea> + document.execCommand('copy') for file:// / older
+  // Safari where navigator.clipboard is unavailable or blocked.
+  function copyText(text) {
+    text = text == null ? '' : String(text);
+    try {
+      if (navigator && navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        return navigator.clipboard.writeText(text).then(function () { return true; },
+                                                        function () { return execCopy(text); });
+      }
+    } catch (e) {}
+    return Promise.resolve(execCopy(text));
+  }
+  function execCopy(text) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'absolute';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+  function trunc(s, n) { s = s == null ? '' : String(s); return s.length > n ? s.slice(0, n) : s; }
+
+  // Run the query against the (lazily built) index and paint results into listHost.
+  function runFinderSearch(q, subjFilter, hyOnly, listHost) {
+    var query = (q || '').toLowerCase().trim();
+    clear(listHost);
+    // min 2 chars — below that, show nothing (not the empty state) so the box is calm.
+    if (query.length < 2) {
+      listHost.appendChild(el('p', 'bf-finder-count bf-subtle', 'Type at least two letters to search your deck.'));
+      return;
+    }
+    var tokens = query.split(/\s+/).filter(function (t) { return t.length; });
+    finderIndex().then(function (idx) {
+      var matches = [];
+      for (var i = 0; i < idx.length; i++) {
+        var c = idx[i];
+        if (subjFilter && c.subj !== subjFilter) continue;
+        if (hyOnly && !c.hy) continue;
+        var ok = true;
+        for (var t = 0; t < tokens.length; t++) {
+          if (c.hay.indexOf(tokens[t]) < 0) { ok = false; break; }
+        }
+        if (ok) matches.push(c);
+      }
+      // sort: high-yield first, then ascending codal position (seq)
+      matches.sort(function (a, b) {
+        if (b.hy !== a.hy) return b.hy - a.hy;
+        return a.seq - b.seq;
+      });
+      clear(listHost);
+      if (!matches.length) {
+        // S2 — empty state (functional, clear English per _voice.md)
+        listHost.appendChild(el('p', 'bf-finder-count bf-empty',
+          'No matches. Try fewer or simpler words — the cards use the codal’s own language.'));
+        return;
+      }
+      var shown = matches.slice(0, 25);
+      var count = el('p', 'bf-finder-count');
+      count.textContent = matches.length + (matches.length === 1 ? ' match' : ' matches')
+        + (matches.length > shown.length ? ' (showing first ' + shown.length + ')' : '');
+      listHost.appendChild(count);
+
+      var ul = el('div', 'bf-finder-results');
+      shown.forEach(function (c) { ul.appendChild(finderRow(c)); });
+      listHost.appendChild(ul);
+    });
+  }
+
+  // One result row: subject chip + front + back + Copy + Log-to-Weak.
+  function finderRow(c) {
+    var row = el('div', 'bf-finder-row');
+    // meta line: subject chip via the app-wide chipSpan (styled .subj s-<key>) + hy tag
+    var meta = el('div', 'bf-finder-meta');
+    if (BF.chipSpan) meta.appendChild(BF.chipSpan(c.subj, subjName(c.subj)));
+    else { var ch = el('span', 'subj ' + (BF.subjCss ? BF.subjCss(c.subj) : 's-' + c.subj)); ch.textContent = subjName(c.subj); meta.appendChild(ch); }
+    if (c.hy) { var hy = el('span', 'bf-anki-hy'); hy.textContent = 'high-yield'; meta.appendChild(hy); }
+    row.appendChild(meta);
+
+    var front = el('div', 'bf-finder-front');
+    front.textContent = c.frontText;             // textContent — safe, no injection
+    row.appendChild(front);
+    var back = el('div', 'bf-finder-back');
+    back.textContent = c.backText;
+    row.appendChild(back);
+
+    var btns = el('div', 'bf-finder-btns');
+    var copy = el('button', 'btn sm', 'Copy');
+    copy.addEventListener('click', function () {
+      copyText(c.frontText + '\n\n' + c.backText).then(function (ok) {
+        try { BF.toast(ok ? 'Copied.' : 'Couldn’t copy automatically — select and copy the text.'); } catch (e) {}
+      });
+    });
+    btns.appendChild(copy);
+
+    var logw = el('button', 'btn sm', 'Log to Weak');
+    logw.addEventListener('click', function () {
+      // CRITICAL: store the 8-key deck subject, NEVER subjName() — Weak items key on
+      // the deck subject everywhere (chip styling + subject filter). A display name
+      // would produce an unstyled s-Taxation chip and break the Weak subject filter.
+      try {
+        BF.addWeak({ subject: c.subj, topic: trunc(c.frontText, 120), ruleMissed: trunc(c.backText, 200), source: 'finder' });
+        BF.toast('Logged. It’ll come back as a drill.');   // S3
+      } catch (e) {}
+      logw.textContent = 'logged ✓';
+      logw.disabled = true;
+    });
+    btns.appendChild(logw);
+    row.appendChild(btns);
+    return row;
+  }
+
+  function renderFinder(host) {
+    var box = el('div', 'bf-card bf-finder');
+    box.appendChild(el('h3', null, 'Provision Finder'));       // S4 title (feature name, English)
+    // S4 subtitle (warm, Taglish) — proofread pending; see Tagalog to Proofread.md
+    box.appendChild(el('p', 'bf-subtle', 'Di mo ma-recall ang exact words? Nasa sarili mong deck lang ’yan — hanapin mo dito.'));
+
+    var controls = el('div', 'bf-finder-controls');
+    // text input (S1 placeholder)
+    var input = el('input', 'bf-finder-q');
+    input.type = 'text';
+    input.setAttribute('placeholder', 'Search your codal cards — e.g. ‘double taxation’, ‘Rule 45’…');
+    input.setAttribute('autocomplete', 'off');
+    input.setAttribute('autocapitalize', 'off');
+    input.setAttribute('spellcheck', 'false');
+    controls.appendChild(input);
+
+    // subject <select>: All + the 8 deck subjects (labels via BF.subjName)
+    var sel = el('select', 'bf-finder-subj');
+    var optAll = el('option', null, 'All subjects'); optAll.value = ''; sel.appendChild(optAll);
+    SUBJ_ORDER.forEach(function (k) {
+      var o = el('option', null, subjName(k)); o.value = k; sel.appendChild(o);
+    });
+    controls.appendChild(sel);
+
+    // high-yield-only checkbox
+    var hyLabel = el('label', 'bf-finder-hy');
+    var hyBox = el('input'); hyBox.type = 'checkbox'; hyLabel.appendChild(hyBox);
+    hyLabel.appendChild(document.createTextNode(' High-yield only'));
+    controls.appendChild(hyLabel);
+
+    box.appendChild(controls);
+
+    var listHost = el('div', 'bf-finder-listhost');
+    box.appendChild(listHost);
+    host.appendChild(box);
+
+    function doSearch() { runFinderSearch(input.value, sel.value, hyBox.checked, listHost); }
+
+    // 250 ms debounce on typing; instant on subject/hy toggle.
+    var deb = null;
+    input.addEventListener('input', function () {
+      if (deb) clearTimeout(deb);
+      deb = setTimeout(doSearch, 250);
+    });
+    sel.addEventListener('change', doSearch);
+    hyBox.addEventListener('change', doSearch);
+
+    // Consume an Essay→Finder handoff: BF.finderPrefill = {q, subj}. Fill, search,
+    // scroll into view, then DELETE the field so a later tab visit doesn't re-fire it.
+    var pf = BF.finderPrefill;
+    if (pf && typeof pf === 'object') {
+      try {
+        if (typeof pf.q === 'string') input.value = pf.q;
+        if (typeof pf.subj === 'string') {
+          // only accept a subject the select actually offers
+          for (var oi = 0; oi < sel.options.length; oi++) {
+            if (sel.options[oi].value === pf.subj) { sel.value = pf.subj; break; }
+          }
+        }
+      } catch (e) {}
+      try { delete BF.finderPrefill; } catch (e) { BF.finderPrefill = null; }
+      doSearch();
+      try { box.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { try { box.scrollIntoView(); } catch (e2) {} }
+    }
+  }
+
+  // ===========================================================================
   // TAB rendering: the seed splash, the reviewer launcher, and the info panels.
   // ===========================================================================
   function renderSplash(host, pct) {
@@ -1072,6 +1301,92 @@
     return start;
   }
 
+  // ---------------------------------------------------------------------------
+  // ANKI HEALTH STRIP — a small, honest, READ-ONLY dashboard on the launcher card.
+  //
+  //   again rate (7d) : share of ratings that were "Again" (rating===1) across ALL
+  //                     revlog reps in the last 7 anki-days. Lower is better; ~10%
+  //                     tracks the 0.90 desired-retention target. Guarded n>=20 else
+  //                     "—". ⚠️ We do NOT compute "true retention": revlog rows store
+  //                     the POST-review state (a failed review lands as 'relearning',
+  //                     a learning graduation as 'review'), so filtering on state
+  //                     would read ~100% forever. Again-rate is the honest proxy.
+  //   due now         : sched rows whose due <= now (what the reviewer would queue).
+  //   new today x/y   : introducedToday / today's ceiling (0 on rest/exam/post-stop).
+  //   seen            : sched rows with reps>0 (cards she has actually started).
+  //   No writes anywhere; reuses the existing IDB read helpers.
+  // ---------------------------------------------------------------------------
+  // Local epoch ms for an ISO date at a given local hour (used for the 7-day cutoff).
+  function isoToLocalMs(iso, hour) {
+    if (typeof iso !== 'string') return NaN;
+    var p = iso.split('-');
+    if (p.length !== 3) return NaN;
+    var d = new Date(+p[0], (+p[1]) - 1, +p[2], hour || 0, 0, 0, 0);
+    return d.getTime();
+  }
+  function computeHealth(now) {
+    // 7 anki-days = today's anki-day + the 6 before it; window opens at 4 AM local of
+    // the earliest day (matches the anki-day 4 AM cutoff). revlog rows carry ts (epoch
+    // ms) but no 'day' field, so we filter by ts against this computed cutoff.
+    var todayAnki = BF.ankiDayISO ? BF.ankiDayISO() : (BF.todayISO ? BF.todayISO() : null);
+    var startISO = (todayAnki && BF.addDays) ? BF.addDays(todayAnki, -6) : todayAnki;
+    var cutoff = isoToLocalMs(startISO, 4);
+    var pRev = (BF.idb && typeof BF.idb.getAllByIndex === 'function')
+      ? BF.idb.getAllByIndex('revlog', null, null, 0).then(function (r) { return r || []; }).catch(function () { return []; })
+      : Promise.resolve([]);
+    var pSched = allSched();   // index-free full scan; already defined above
+    return Promise.all([pRev, pSched]).then(function (res) {
+      var rev = res[0] || [], sched = res[1] || [];
+      // again rate (7d): share of rating===1 across ALL reps in the window.
+      var n = 0, again = 0;
+      for (var i = 0; i < rev.length; i++) {
+        var lg = rev[i];
+        if (!lg) continue;
+        var ts = +lg.ts;
+        if (!isFiniteNum(ts)) continue;
+        if (isFiniteNum(cutoff) && ts < cutoff) continue;
+        n++;
+        if (+lg.rating === 1) again++;
+      }
+      var againRate = (n >= 20) ? (Math.round(100 * again / n) + '%') : '—';
+      // due now + total seen from the sched store.
+      var dueNow = 0, seen = 0;
+      for (var j = 0; j < sched.length; j++) {
+        var s = sched[j];
+        if (!s) continue;
+        if ((s.due || 0) <= now) dueNow++;
+        if ((s.reps || 0) > 0) seen++;
+      }
+      return { againRate: againRate, dueNow: dueNow, seen: seen };
+    }).catch(function () { return { againRate: '—', dueNow: 0, seen: 0 }; });
+  }
+  // Build the strip element and fill it asynchronously. new-today x/y is synchronous
+  // (from the store + today's ceiling); the rest arrive from computeHealth().
+  function buildHealthStrip(dateISO, a, maxCeil) {
+    var strip = el('div', 'bf-health');
+    function item(numText, labelText, id) {
+      var it = el('div', 'bf-health-item');
+      var num = el('div', 'bf-health-num', numText);
+      if (id) num.id = id;
+      it.appendChild(num);
+      it.appendChild(el('div', 'bf-health-lbl', labelText));
+      strip.appendChild(it);
+      return num;
+    }
+    item('…', 'again rate (7d)', 'bf-health-again');
+    item('…', 'due now', 'bf-health-due');
+    // new today x/y — known synchronously.
+    item((a ? a.introducedToday : 0) + '/' + (maxCeil || 0), 'new today', null);
+    item('…', 'seen', 'bf-health-seen');
+
+    computeHealth(nowMs()).then(function (h) {
+      var ag = document.getElementById('bf-health-again'); if (ag) ag.textContent = h.againRate;
+      var du = document.getElementById('bf-health-due'); if (du) du.textContent = String(h.dueNow);
+      var se = document.getElementById('bf-health-seen'); if (se) se.textContent = String(h.seen);
+    });
+    return strip;
+  }
+
   function renderLauncher(host) {
     var a = rolloverIfNeeded();
     var box = el('div', 'bf-card');
@@ -1090,6 +1405,10 @@
     var withRoom = allowed.filter(function (s) { return dailyCeiling(dateISO, s) > 0; });
     var maxCeil = 0;
     withRoom.forEach(function (s) { maxCeil = Math.max(maxCeil, dailyCeiling(dateISO, s)); });
+
+    // Read-only health strip (again rate 7d · due now · new today x/y · seen), common
+    // to both the has-new-room and reviews-only branches below.
+    box.appendChild(buildHealthStrip(dateISO, a, maxCeil));
 
     var m = minutesUsed(a);
     var tlineText = 'Time on cards today: ' + Math.round(m) + ' / 60 min' +
@@ -1156,6 +1475,8 @@
       renderLauncher(rootEl);
       renderSettings(rootEl);
       renderNumbers(rootEl);
+      // Finder after the numbers panel; depends only on loadSeed(), not the IDB store.
+      renderFinder(rootEl);
     }).catch(function (err) {
       clear(rootEl);
       var box = el('div', 'bf-card');
@@ -1165,6 +1486,9 @@
       // settings + numbers don't need the seeded store (numbers reads the seed file).
       renderSettings(rootEl);
       renderNumbers(rootEl);
+      // Finder MUST render here too — it needs only loadSeed(), not IDB — so an
+      // Essay→Finder handoff (BF.finderPrefill) is never dropped when seeding fails.
+      renderFinder(rootEl);
     });
   }
 

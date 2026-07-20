@@ -219,13 +219,14 @@ UID:barfocus-20260618-b17@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260618T183000
 DTEND;TZID=Asia/Manila:20260618T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -488,13 +489,14 @@ UID:barfocus-20260619-b17@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260619T183000
 DTEND;TZID=Asia/Manila:20260619T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1026,13 +1028,14 @@ UID:barfocus-20260622-b06@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260622T074500
 DTEND;TZID=Asia/Manila:20260622T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1174,13 +1177,14 @@ UID:barfocus-20260622-b18@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260622T183000
 DTEND;TZID=Asia/Manila:20260622T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1314,13 +1318,14 @@ UID:barfocus-20260623-b06@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260623T074500
 DTEND;TZID=Asia/Manila:20260623T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1462,13 +1467,14 @@ UID:barfocus-20260623-b18@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260623T183000
 DTEND;TZID=Asia/Manila:20260623T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1602,13 +1608,14 @@ UID:barfocus-20260624-b06@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260624T074500
 DTEND;TZID=Asia/Manila:20260624T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1750,13 +1757,14 @@ UID:barfocus-20260624-b18@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260624T183000
 DTEND;TZID=Asia/Manila:20260624T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1890,13 +1898,14 @@ UID:barfocus-20260625-b06@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260625T074500
 DTEND;TZID=Asia/Manila:20260625T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2038,13 +2047,14 @@ UID:barfocus-20260625-b18@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260625T183000
 DTEND;TZID=Asia/Manila:20260625T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2178,13 +2188,14 @@ UID:barfocus-20260626-b06@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260626T074500
 DTEND;TZID=Asia/Manila:20260626T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2326,13 +2337,14 @@ UID:barfocus-20260626-b18@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260626T183000
 DTEND;TZID=Asia/Manila:20260626T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -2876,13 +2888,14 @@ UID:barfocus-20260629-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260629T074500
 DTEND;TZID=Asia/Manila:20260629T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3024,13 +3037,14 @@ UID:barfocus-20260629-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260629T183000
 DTEND;TZID=Asia/Manila:20260629T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3175,13 +3189,14 @@ UID:barfocus-20260630-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260630T074500
 DTEND;TZID=Asia/Manila:20260630T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3323,13 +3338,14 @@ UID:barfocus-20260630-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260630T183000
 DTEND;TZID=Asia/Manila:20260630T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3474,13 +3490,14 @@ UID:barfocus-20260701-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260701T074500
 DTEND;TZID=Asia/Manila:20260701T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3622,13 +3639,14 @@ UID:barfocus-20260701-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260701T183000
 DTEND;TZID=Asia/Manila:20260701T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3773,13 +3791,14 @@ UID:barfocus-20260702-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260702T074500
 DTEND;TZID=Asia/Manila:20260702T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -3921,13 +3940,14 @@ UID:barfocus-20260702-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260702T183000
 DTEND;TZID=Asia/Manila:20260702T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4072,13 +4092,14 @@ UID:barfocus-20260703-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260703T074500
 DTEND;TZID=Asia/Manila:20260703T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4220,13 +4241,14 @@ UID:barfocus-20260703-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260703T183000
 DTEND;TZID=Asia/Manila:20260703T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4780,13 +4802,14 @@ UID:barfocus-20260706-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260706T074500
 DTEND;TZID=Asia/Manila:20260706T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -4928,13 +4951,14 @@ UID:barfocus-20260706-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260706T183000
 DTEND;TZID=Asia/Manila:20260706T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5079,13 +5103,14 @@ UID:barfocus-20260707-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260707T074500
 DTEND;TZID=Asia/Manila:20260707T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5227,13 +5252,14 @@ UID:barfocus-20260707-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260707T183000
 DTEND;TZID=Asia/Manila:20260707T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5378,13 +5404,14 @@ UID:barfocus-20260708-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260708T074500
 DTEND;TZID=Asia/Manila:20260708T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5526,13 +5553,14 @@ UID:barfocus-20260708-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260708T183000
 DTEND;TZID=Asia/Manila:20260708T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5677,13 +5705,14 @@ UID:barfocus-20260709-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260709T074500
 DTEND;TZID=Asia/Manila:20260709T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5825,13 +5854,14 @@ UID:barfocus-20260709-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260709T183000
 DTEND;TZID=Asia/Manila:20260709T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -5976,13 +6006,14 @@ UID:barfocus-20260710-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260710T074500
 DTEND;TZID=Asia/Manila:20260710T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6124,13 +6155,14 @@ UID:barfocus-20260710-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260710T183000
 DTEND;TZID=Asia/Manila:20260710T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6684,13 +6716,14 @@ UID:barfocus-20260713-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260713T074500
 DTEND;TZID=Asia/Manila:20260713T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6832,13 +6865,14 @@ UID:barfocus-20260713-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260713T183000
 DTEND;TZID=Asia/Manila:20260713T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -6983,13 +7017,14 @@ UID:barfocus-20260714-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260714T074500
 DTEND;TZID=Asia/Manila:20260714T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -7131,13 +7166,14 @@ UID:barfocus-20260714-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260714T183000
 DTEND;TZID=Asia/Manila:20260714T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -7282,13 +7318,14 @@ UID:barfocus-20260715-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260715T074500
 DTEND;TZID=Asia/Manila:20260715T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -7430,13 +7467,14 @@ UID:barfocus-20260715-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260715T183000
 DTEND;TZID=Asia/Manila:20260715T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -7581,13 +7619,14 @@ UID:barfocus-20260716-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260716T074500
 DTEND;TZID=Asia/Manila:20260716T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -7729,13 +7768,14 @@ UID:barfocus-20260716-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260716T183000
 DTEND;TZID=Asia/Manila:20260716T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -7880,13 +7920,14 @@ UID:barfocus-20260717-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260717T074500
 DTEND;TZID=Asia/Manila:20260717T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -8028,13 +8069,14 @@ UID:barfocus-20260717-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260717T183000
 DTEND;TZID=Asia/Manila:20260717T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -8588,13 +8630,14 @@ UID:barfocus-20260720-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260720T074500
 DTEND;TZID=Asia/Manila:20260720T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -8736,13 +8779,14 @@ UID:barfocus-20260720-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260720T183000
 DTEND;TZID=Asia/Manila:20260720T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -8887,13 +8931,14 @@ UID:barfocus-20260721-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260721T074500
 DTEND;TZID=Asia/Manila:20260721T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -9035,13 +9080,14 @@ UID:barfocus-20260721-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260721T183000
 DTEND;TZID=Asia/Manila:20260721T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -9186,13 +9232,14 @@ UID:barfocus-20260722-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260722T074500
 DTEND;TZID=Asia/Manila:20260722T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -9334,13 +9381,14 @@ UID:barfocus-20260722-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260722T183000
 DTEND;TZID=Asia/Manila:20260722T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -9485,13 +9533,14 @@ UID:barfocus-20260723-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260723T074500
 DTEND;TZID=Asia/Manila:20260723T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -9633,13 +9682,14 @@ UID:barfocus-20260723-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260723T183000
 DTEND;TZID=Asia/Manila:20260723T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -9784,13 +9834,14 @@ UID:barfocus-20260724-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260724T074500
 DTEND;TZID=Asia/Manila:20260724T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -9932,13 +9983,14 @@ UID:barfocus-20260724-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260724T183000
 DTEND;TZID=Asia/Manila:20260724T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -10248,41 +10300,78 @@ END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260726-b00@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260726T053000
-DTEND;TZID=Asia/Manila:20260726T060000
+DTSTART;TZID=Asia/Manila:20260726T050000
+DTEND;TZID=Asia/Manila:20260726T051000
 SUMMARY:Wake · Morning Offering
-DESCRIPTION:sleep in ~1.5 hrs  Part of your daily plan (no alarm).
+DESCRIPTION:one hour of sleep-in kept  Part of your daily plan (no alarm).
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260726-b01@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260726T060000
-DTEND;TZID=Asia/Manila:20260726T062000
-SUMMARY:Mental prayer
-DESCRIPTION:Part of your daily plan (no alarm).
+DTSTART;TZID=Asia/Manila:20260726T050000
+DTEND;TZID=Asia/Manila:20260726T051500
+SUMMARY:Bwelo
+DESCRIPTION:coffee · get your bearings  Part of your daily plan (no alarm)
+ .
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260726-b02@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260726T062000
-DTEND;TZID=Asia/Manila:20260726T090000
-SUMMARY:Light Q&A / weak-area review
-DESCRIPTION:~2 hrs\, gentle  Study block — turn your Study Focus on for t
- his one.
+DTSTART;TZID=Asia/Manila:20260726T051500
+DTEND;TZID=Asia/Manila:20260726T053000
+SUMMARY:Mental prayer
+DESCRIPTION:15 min  Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260726-b03@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260726T053000
+DTEND;TZID=Asia/Manila:20260726T073000
+SUMMARY:REVIEWER — today's topic
+DESCRIPTION:read → close book → recall  Study block — turn your Study
+  Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / weak-area review
+DESCRIPTION:REVIEWER — today's topic
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260726-b03@barfocus.dianne
+UID:barfocus-20260726-b04@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260726T073000
+DTEND;TZID=Asia/Manila:20260726T080000
+SUMMARY:Breakfast
+DESCRIPTION:Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260726-b05@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260726T080000
+DTEND;TZID=Asia/Manila:20260726T090000
+SUMMARY:REVIEWER — continue
+DESCRIPTION:short block\; leave for Mass unhurried  Study block — turn yo
+ ur Study Focus on for this one.
+CATEGORIES:STUDY
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:REVIEWER — continue
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260726-b06@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260726T090000
 DTEND;TZID=Asia/Manila:20260726T103000
@@ -10293,22 +10382,23 @@ CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260726-b04@barfocus.dianne
+UID:barfocus-20260726-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260726T103000
 DTEND;TZID=Asia/Manila:20260726T120000
-SUMMARY:Anki + light reading
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:BAR Q&A — today's topic\, timed
+DESCRIPTION:~12 min/question\, ALAC format  Study block — turn your Study
+  Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anki + light reading
+DESCRIPTION:BAR Q&A — today's topic\, timed
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260726-b05@barfocus.dianne
+UID:barfocus-20260726-b08@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260726T120000
 DTEND;TZID=Asia/Manila:20260726T121000
@@ -10318,46 +10408,11 @@ CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260726-b06@barfocus.dianne
-DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260726T120000
-DTEND;TZID=Asia/Manila:20260726T133000
-SUMMARY:Relaxed lunch
-DESCRIPTION:Part of your daily plan (no alarm).
-CATEGORIES:ROUTINE
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:barfocus-20260726-b07@barfocus.dianne
-DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260726T133000
-DTEND;TZID=Asia/Manila:20260726T153000
-SUMMARY:Massage @ Cedar Wellness Spa
-DESCRIPTION:2 hrs  Part of your daily plan (no alarm).
-CATEGORIES:ROUTINE
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:barfocus-20260726-b08@barfocus.dianne
-DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260726T153000
-DTEND;TZID=Asia/Manila:20260726T170000
-SUMMARY:Weekly review & planning + Rosary
-DESCRIPTION:Study block — turn your Study Focus on for this one.
-CATEGORIES:STUDY
-TRANSP:OPAQUE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Weekly review & planning + Rosary
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:barfocus-20260726-b09@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260726T170000
-DTEND;TZID=Asia/Manila:20260726T180000
-SUMMARY:Lighter exercise (walk)
+DTSTART;TZID=Asia/Manila:20260726T120000
+DTEND;TZID=Asia/Manila:20260726T130000
+SUMMARY:Relaxed lunch
 DESCRIPTION:Part of your daily plan (no alarm).
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
@@ -10365,17 +10420,80 @@ END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260726-b10@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260726T180000
-DTEND;TZID=Asia/Manila:20260726T183000
-SUMMARY:Light dinner
-DESCRIPTION:Part of your daily plan (no alarm).
+DTSTART;TZID=Asia/Manila:20260726T130000
+DTEND;TZID=Asia/Manila:20260726T133000
+SUMMARY:Rosary
+DESCRIPTION:pray while walking  Part of your daily plan (no alarm).
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260726-b11@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260726T183000
+DTSTART;TZID=Asia/Manila:20260726T133000
+DTEND;TZID=Asia/Manila:20260726T154500
+SUMMARY:Massage @ Cedar Wellness Spa
+DESCRIPTION:2 hrs — non-negotiable recovery  Part of your daily plan (no 
+ alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260726-b12@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260726T154500
+DTEND;TZID=Asia/Manila:20260726T164500
+SUMMARY:ANKI
+DESCRIPTION:hard cap 60 min — the timer wins  Study block — turn your S
+ tudy Focus on for this one.
+CATEGORIES:STUDY
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ANKI
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260726-b13@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260726T164500
+DTEND;TZID=Asia/Manila:20260726T173000
+SUMMARY:Weekly review & planning
+DESCRIPTION:error log · Coverage 'shaky' marks · back up progress · plan
+  the week  Study block — turn your Study Focus on for this one.
+CATEGORIES:STUDY
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Weekly review & planning
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260726-b14@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260726T173000
+DTEND;TZID=Asia/Manila:20260726T181500
+SUMMARY:Lighter exercise (walk)
+DESCRIPTION:Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260726-b15@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260726T181500
+DTEND;TZID=Asia/Manila:20260726T184500
+SUMMARY:Light dinner
+DESCRIPTION:Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260726-b16@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260726T184500
 DTEND;TZID=Asia/Manila:20260726T190000
 SUMMARY:Spiritual reading + lay out Monday materials
 DESCRIPTION:Part of your daily plan (no alarm).
@@ -10383,7 +10501,7 @@ CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260726-b12@barfocus.dianne
+UID:barfocus-20260726-b17@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260726T190000
 DTEND;TZID=Asia/Manila:20260726T191500
@@ -10492,13 +10610,14 @@ UID:barfocus-20260727-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260727T074500
 DTEND;TZID=Asia/Manila:20260727T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -10640,13 +10759,14 @@ UID:barfocus-20260727-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260727T183000
 DTEND;TZID=Asia/Manila:20260727T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -10791,13 +10911,14 @@ UID:barfocus-20260728-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260728T074500
 DTEND;TZID=Asia/Manila:20260728T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -10939,13 +11060,14 @@ UID:barfocus-20260728-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260728T183000
 DTEND;TZID=Asia/Manila:20260728T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -11090,13 +11212,14 @@ UID:barfocus-20260729-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260729T074500
 DTEND;TZID=Asia/Manila:20260729T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -11238,13 +11361,14 @@ UID:barfocus-20260729-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260729T183000
 DTEND;TZID=Asia/Manila:20260729T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -11389,13 +11513,14 @@ UID:barfocus-20260730-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260730T074500
 DTEND;TZID=Asia/Manila:20260730T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -11537,13 +11662,14 @@ UID:barfocus-20260730-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260730T183000
 DTEND;TZID=Asia/Manila:20260730T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -11688,13 +11814,14 @@ UID:barfocus-20260731-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260731T074500
 DTEND;TZID=Asia/Manila:20260731T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -11836,13 +11963,14 @@ UID:barfocus-20260731-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260731T183000
 DTEND;TZID=Asia/Manila:20260731T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -12152,18 +12280,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260802-b00@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260802T053000
-DTEND;TZID=Asia/Manila:20260802T060000
+DTSTART;TZID=Asia/Manila:20260802T063000
+DTEND;TZID=Asia/Manila:20260802T064000
 SUMMARY:Wake · Morning Offering
-DESCRIPTION:sleep in ~1.5 hrs  Part of your daily plan (no alarm).
+DESCRIPTION:full rest today — sleep in  Part of your daily plan (no alarm
+ ).
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260802-b01@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260802T060000
-DTEND;TZID=Asia/Manila:20260802T062000
+DTSTART;TZID=Asia/Manila:20260802T070000
+DTEND;TZID=Asia/Manila:20260802T072000
 SUMMARY:Mental prayer
 DESCRIPTION:Part of your daily plan (no alarm).
 CATEGORIES:ROUTINE
@@ -12172,18 +12301,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260802-b02@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260802T062000
+DTSTART;TZID=Asia/Manila:20260802T072000
 DTEND;TZID=Asia/Manila:20260802T090000
-SUMMARY:Light Q&A / weak-area review
-DESCRIPTION:~2 hrs\, gentle  Study block — turn your Study Focus on for t
- his one.
-CATEGORIES:STUDY
+SUMMARY:Slow morning
+DESCRIPTION:breakfast · no books today  Part of your daily plan (no alarm)
+ .
+CATEGORIES:ROUTINE
 TRANSP:OPAQUE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Light Q&A / weak-area review
-TRIGGER:PT0M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260802-b03@barfocus.dianne
@@ -12201,15 +12325,10 @@ UID:barfocus-20260802-b04@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260802T103000
 DTEND;TZID=Asia/Manila:20260802T120000
-SUMMARY:Anki + light reading
-DESCRIPTION:Study block — turn your Study Focus on for this one.
-CATEGORIES:STUDY
+SUMMARY:Free time
+DESCRIPTION:Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
 TRANSP:OPAQUE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Anki + light reading
-TRIGGER:PT0M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260802-b05@barfocus.dianne
@@ -12235,7 +12354,7 @@ BEGIN:VEVENT
 UID:barfocus-20260802-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260802T133000
-DTEND;TZID=Asia/Manila:20260802T153000
+DTEND;TZID=Asia/Manila:20260802T154500
 SUMMARY:Massage @ Cedar Wellness Spa
 DESCRIPTION:2 hrs  Part of your daily plan (no alarm).
 CATEGORIES:ROUTINE
@@ -12244,24 +12363,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260802-b08@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260802T153000
-DTEND;TZID=Asia/Manila:20260802T170000
-SUMMARY:Weekly review & planning + Rosary
-DESCRIPTION:Study block — turn your Study Focus on for this one.
-CATEGORIES:STUDY
+DTSTART;TZID=Asia/Manila:20260802T154500
+DTEND;TZID=Asia/Manila:20260802T161500
+SUMMARY:Rosary
+DESCRIPTION:pray while walking  Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
 TRANSP:OPAQUE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Weekly review & planning + Rosary
-TRIGGER:PT0M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260802-b09@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260802T170000
+DTSTART;TZID=Asia/Manila:20260802T161500
 DTEND;TZID=Asia/Manila:20260802T180000
-SUMMARY:Lighter exercise (walk)
+SUMMARY:Rest / family time
 DESCRIPTION:Part of your daily plan (no alarm).
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
@@ -12292,7 +12406,7 @@ DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260802T190000
 DTEND;TZID=Asia/Manila:20260802T191500
 SUMMARY:Relax · Examination of conscience · early sleep
-DESCRIPTION:reset for Mon 4:00  Part of your daily plan (no alarm).
+DESCRIPTION:Part of your daily plan (no alarm).
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
@@ -12396,13 +12510,14 @@ UID:barfocus-20260803-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260803T074500
 DTEND;TZID=Asia/Manila:20260803T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -12544,13 +12659,14 @@ UID:barfocus-20260803-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260803T183000
 DTEND;TZID=Asia/Manila:20260803T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -12695,13 +12811,14 @@ UID:barfocus-20260804-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260804T074500
 DTEND;TZID=Asia/Manila:20260804T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -12843,13 +12960,14 @@ UID:barfocus-20260804-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260804T183000
 DTEND;TZID=Asia/Manila:20260804T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -12994,13 +13112,14 @@ UID:barfocus-20260805-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260805T074500
 DTEND;TZID=Asia/Manila:20260805T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -13142,13 +13261,14 @@ UID:barfocus-20260805-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260805T183000
 DTEND;TZID=Asia/Manila:20260805T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -13293,13 +13413,14 @@ UID:barfocus-20260806-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260806T074500
 DTEND;TZID=Asia/Manila:20260806T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -13441,13 +13562,14 @@ UID:barfocus-20260806-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260806T183000
 DTEND;TZID=Asia/Manila:20260806T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -13592,13 +13714,14 @@ UID:barfocus-20260807-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260807T074500
 DTEND;TZID=Asia/Manila:20260807T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -13740,13 +13863,14 @@ UID:barfocus-20260807-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260807T183000
 DTEND;TZID=Asia/Manila:20260807T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -14056,41 +14180,78 @@ END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260809-b00@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260809T053000
-DTEND;TZID=Asia/Manila:20260809T060000
+DTSTART;TZID=Asia/Manila:20260809T050000
+DTEND;TZID=Asia/Manila:20260809T051000
 SUMMARY:Wake · Morning Offering
-DESCRIPTION:sleep in ~1.5 hrs  Part of your daily plan (no alarm).
+DESCRIPTION:one hour of sleep-in kept  Part of your daily plan (no alarm).
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260809-b01@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260809T060000
-DTEND;TZID=Asia/Manila:20260809T062000
-SUMMARY:Mental prayer
-DESCRIPTION:Part of your daily plan (no alarm).
+DTSTART;TZID=Asia/Manila:20260809T050000
+DTEND;TZID=Asia/Manila:20260809T051500
+SUMMARY:Bwelo
+DESCRIPTION:coffee · get your bearings  Part of your daily plan (no alarm)
+ .
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260809-b02@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260809T062000
-DTEND;TZID=Asia/Manila:20260809T090000
-SUMMARY:Light Q&A / weak-area review
-DESCRIPTION:~2 hrs\, gentle  Study block — turn your Study Focus on for t
- his one.
+DTSTART;TZID=Asia/Manila:20260809T051500
+DTEND;TZID=Asia/Manila:20260809T053000
+SUMMARY:Mental prayer
+DESCRIPTION:15 min  Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260809-b03@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260809T053000
+DTEND;TZID=Asia/Manila:20260809T073000
+SUMMARY:REVIEWER — today's topic
+DESCRIPTION:read → close book → recall  Study block — turn your Study
+  Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / weak-area review
+DESCRIPTION:REVIEWER — today's topic
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260809-b03@barfocus.dianne
+UID:barfocus-20260809-b04@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260809T073000
+DTEND;TZID=Asia/Manila:20260809T080000
+SUMMARY:Breakfast
+DESCRIPTION:Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260809-b05@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260809T080000
+DTEND;TZID=Asia/Manila:20260809T090000
+SUMMARY:REVIEWER — continue
+DESCRIPTION:short block\; leave for Mass unhurried  Study block — turn yo
+ ur Study Focus on for this one.
+CATEGORIES:STUDY
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:REVIEWER — continue
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260809-b06@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260809T090000
 DTEND;TZID=Asia/Manila:20260809T103000
@@ -14101,22 +14262,23 @@ CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260809-b04@barfocus.dianne
+UID:barfocus-20260809-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260809T103000
 DTEND;TZID=Asia/Manila:20260809T120000
-SUMMARY:Anki + light reading
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:BAR Q&A — today's topic\, timed
+DESCRIPTION:~12 min/question\, ALAC format  Study block — turn your Study
+  Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anki + light reading
+DESCRIPTION:BAR Q&A — today's topic\, timed
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260809-b05@barfocus.dianne
+UID:barfocus-20260809-b08@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260809T120000
 DTEND;TZID=Asia/Manila:20260809T121000
@@ -14126,46 +14288,11 @@ CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260809-b06@barfocus.dianne
-DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260809T120000
-DTEND;TZID=Asia/Manila:20260809T133000
-SUMMARY:Relaxed lunch
-DESCRIPTION:Part of your daily plan (no alarm).
-CATEGORIES:ROUTINE
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:barfocus-20260809-b07@barfocus.dianne
-DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260809T133000
-DTEND;TZID=Asia/Manila:20260809T153000
-SUMMARY:Massage @ Cedar Wellness Spa
-DESCRIPTION:2 hrs  Part of your daily plan (no alarm).
-CATEGORIES:ROUTINE
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:barfocus-20260809-b08@barfocus.dianne
-DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260809T153000
-DTEND;TZID=Asia/Manila:20260809T170000
-SUMMARY:Weekly review & planning + Rosary
-DESCRIPTION:Study block — turn your Study Focus on for this one.
-CATEGORIES:STUDY
-TRANSP:OPAQUE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Weekly review & planning + Rosary
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:barfocus-20260809-b09@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260809T170000
-DTEND;TZID=Asia/Manila:20260809T180000
-SUMMARY:Lighter exercise (walk)
+DTSTART;TZID=Asia/Manila:20260809T120000
+DTEND;TZID=Asia/Manila:20260809T130000
+SUMMARY:Relaxed lunch
 DESCRIPTION:Part of your daily plan (no alarm).
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
@@ -14173,17 +14300,80 @@ END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260809-b10@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260809T180000
-DTEND;TZID=Asia/Manila:20260809T183000
-SUMMARY:Light dinner
-DESCRIPTION:Part of your daily plan (no alarm).
+DTSTART;TZID=Asia/Manila:20260809T130000
+DTEND;TZID=Asia/Manila:20260809T133000
+SUMMARY:Rosary
+DESCRIPTION:pray while walking  Part of your daily plan (no alarm).
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260809-b11@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260809T183000
+DTSTART;TZID=Asia/Manila:20260809T133000
+DTEND;TZID=Asia/Manila:20260809T154500
+SUMMARY:Massage @ Cedar Wellness Spa
+DESCRIPTION:2 hrs — non-negotiable recovery  Part of your daily plan (no 
+ alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260809-b12@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260809T154500
+DTEND;TZID=Asia/Manila:20260809T164500
+SUMMARY:ANKI
+DESCRIPTION:hard cap 60 min — the timer wins  Study block — turn your S
+ tudy Focus on for this one.
+CATEGORIES:STUDY
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ANKI
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260809-b13@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260809T164500
+DTEND;TZID=Asia/Manila:20260809T173000
+SUMMARY:Weekly review & planning
+DESCRIPTION:error log · Coverage 'shaky' marks · back up progress · plan
+  the week  Study block — turn your Study Focus on for this one.
+CATEGORIES:STUDY
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Weekly review & planning
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260809-b14@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260809T173000
+DTEND;TZID=Asia/Manila:20260809T181500
+SUMMARY:Lighter exercise (walk)
+DESCRIPTION:Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260809-b15@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260809T181500
+DTEND;TZID=Asia/Manila:20260809T184500
+SUMMARY:Light dinner
+DESCRIPTION:Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260809-b16@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260809T184500
 DTEND;TZID=Asia/Manila:20260809T190000
 SUMMARY:Spiritual reading + lay out Monday materials
 DESCRIPTION:Part of your daily plan (no alarm).
@@ -14191,7 +14381,7 @@ CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260809-b12@barfocus.dianne
+UID:barfocus-20260809-b17@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260809T190000
 DTEND;TZID=Asia/Manila:20260809T191500
@@ -14300,13 +14490,14 @@ UID:barfocus-20260810-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260810T074500
 DTEND;TZID=Asia/Manila:20260810T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -14448,13 +14639,14 @@ UID:barfocus-20260810-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260810T183000
 DTEND;TZID=Asia/Manila:20260810T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -14599,13 +14791,14 @@ UID:barfocus-20260811-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260811T074500
 DTEND;TZID=Asia/Manila:20260811T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -14747,13 +14940,14 @@ UID:barfocus-20260811-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260811T183000
 DTEND;TZID=Asia/Manila:20260811T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -14898,13 +15092,14 @@ UID:barfocus-20260812-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260812T074500
 DTEND;TZID=Asia/Manila:20260812T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -15046,13 +15241,14 @@ UID:barfocus-20260812-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260812T183000
 DTEND;TZID=Asia/Manila:20260812T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -15197,13 +15393,14 @@ UID:barfocus-20260813-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260813T074500
 DTEND;TZID=Asia/Manila:20260813T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -15345,13 +15542,14 @@ UID:barfocus-20260813-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260813T183000
 DTEND;TZID=Asia/Manila:20260813T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -15496,13 +15694,14 @@ UID:barfocus-20260814-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260814T074500
 DTEND;TZID=Asia/Manila:20260814T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -15644,13 +15843,14 @@ UID:barfocus-20260814-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260814T183000
 DTEND;TZID=Asia/Manila:20260814T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -15960,41 +16160,78 @@ END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260816-b00@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260816T053000
-DTEND;TZID=Asia/Manila:20260816T060000
+DTSTART;TZID=Asia/Manila:20260816T050000
+DTEND;TZID=Asia/Manila:20260816T051000
 SUMMARY:Wake · Morning Offering
-DESCRIPTION:sleep in ~1.5 hrs  Part of your daily plan (no alarm).
+DESCRIPTION:one hour of sleep-in kept  Part of your daily plan (no alarm).
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260816-b01@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260816T060000
-DTEND;TZID=Asia/Manila:20260816T062000
-SUMMARY:Mental prayer
-DESCRIPTION:Part of your daily plan (no alarm).
+DTSTART;TZID=Asia/Manila:20260816T050000
+DTEND;TZID=Asia/Manila:20260816T051500
+SUMMARY:Bwelo
+DESCRIPTION:coffee · get your bearings  Part of your daily plan (no alarm)
+ .
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260816-b02@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260816T062000
-DTEND;TZID=Asia/Manila:20260816T090000
-SUMMARY:Light Q&A / weak-area review
-DESCRIPTION:~2 hrs\, gentle  Study block — turn your Study Focus on for t
- his one.
+DTSTART;TZID=Asia/Manila:20260816T051500
+DTEND;TZID=Asia/Manila:20260816T053000
+SUMMARY:Mental prayer
+DESCRIPTION:15 min  Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260816-b03@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260816T053000
+DTEND;TZID=Asia/Manila:20260816T073000
+SUMMARY:REVIEWER — today's topic
+DESCRIPTION:read → close book → recall  Study block — turn your Study
+  Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / weak-area review
+DESCRIPTION:REVIEWER — today's topic
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260816-b03@barfocus.dianne
+UID:barfocus-20260816-b04@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260816T073000
+DTEND;TZID=Asia/Manila:20260816T080000
+SUMMARY:Breakfast
+DESCRIPTION:Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260816-b05@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260816T080000
+DTEND;TZID=Asia/Manila:20260816T090000
+SUMMARY:REVIEWER — continue
+DESCRIPTION:short block\; leave for Mass unhurried  Study block — turn yo
+ ur Study Focus on for this one.
+CATEGORIES:STUDY
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:REVIEWER — continue
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260816-b06@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260816T090000
 DTEND;TZID=Asia/Manila:20260816T103000
@@ -16005,22 +16242,23 @@ CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260816-b04@barfocus.dianne
+UID:barfocus-20260816-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260816T103000
 DTEND;TZID=Asia/Manila:20260816T120000
-SUMMARY:Anki + light reading
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:BAR Q&A — today's topic\, timed
+DESCRIPTION:~12 min/question\, ALAC format  Study block — turn your Study
+  Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anki + light reading
+DESCRIPTION:BAR Q&A — today's topic\, timed
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260816-b05@barfocus.dianne
+UID:barfocus-20260816-b08@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260816T120000
 DTEND;TZID=Asia/Manila:20260816T121000
@@ -16030,46 +16268,11 @@ CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260816-b06@barfocus.dianne
-DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260816T120000
-DTEND;TZID=Asia/Manila:20260816T133000
-SUMMARY:Relaxed lunch
-DESCRIPTION:Part of your daily plan (no alarm).
-CATEGORIES:ROUTINE
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:barfocus-20260816-b07@barfocus.dianne
-DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260816T133000
-DTEND;TZID=Asia/Manila:20260816T153000
-SUMMARY:Massage @ Cedar Wellness Spa
-DESCRIPTION:2 hrs  Part of your daily plan (no alarm).
-CATEGORIES:ROUTINE
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:barfocus-20260816-b08@barfocus.dianne
-DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260816T153000
-DTEND;TZID=Asia/Manila:20260816T170000
-SUMMARY:Weekly review & planning + Rosary
-DESCRIPTION:Study block — turn your Study Focus on for this one.
-CATEGORIES:STUDY
-TRANSP:OPAQUE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Weekly review & planning + Rosary
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:barfocus-20260816-b09@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260816T170000
-DTEND;TZID=Asia/Manila:20260816T180000
-SUMMARY:Lighter exercise (walk)
+DTSTART;TZID=Asia/Manila:20260816T120000
+DTEND;TZID=Asia/Manila:20260816T130000
+SUMMARY:Relaxed lunch
 DESCRIPTION:Part of your daily plan (no alarm).
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
@@ -16077,17 +16280,80 @@ END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260816-b10@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260816T180000
-DTEND;TZID=Asia/Manila:20260816T183000
-SUMMARY:Light dinner
-DESCRIPTION:Part of your daily plan (no alarm).
+DTSTART;TZID=Asia/Manila:20260816T130000
+DTEND;TZID=Asia/Manila:20260816T133000
+SUMMARY:Rosary
+DESCRIPTION:pray while walking  Part of your daily plan (no alarm).
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260816-b11@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260816T183000
+DTSTART;TZID=Asia/Manila:20260816T133000
+DTEND;TZID=Asia/Manila:20260816T154500
+SUMMARY:Massage @ Cedar Wellness Spa
+DESCRIPTION:2 hrs — non-negotiable recovery  Part of your daily plan (no 
+ alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260816-b12@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260816T154500
+DTEND;TZID=Asia/Manila:20260816T164500
+SUMMARY:ANKI
+DESCRIPTION:hard cap 60 min — the timer wins  Study block — turn your S
+ tudy Focus on for this one.
+CATEGORIES:STUDY
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ANKI
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260816-b13@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260816T164500
+DTEND;TZID=Asia/Manila:20260816T173000
+SUMMARY:Weekly review & planning
+DESCRIPTION:error log · Coverage 'shaky' marks · back up progress · plan
+  the week  Study block — turn your Study Focus on for this one.
+CATEGORIES:STUDY
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Weekly review & planning
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260816-b14@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260816T173000
+DTEND;TZID=Asia/Manila:20260816T181500
+SUMMARY:Lighter exercise (walk)
+DESCRIPTION:Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260816-b15@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260816T181500
+DTEND;TZID=Asia/Manila:20260816T184500
+SUMMARY:Light dinner
+DESCRIPTION:Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260816-b16@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260816T184500
 DTEND;TZID=Asia/Manila:20260816T190000
 SUMMARY:Spiritual reading + lay out Monday materials
 DESCRIPTION:Part of your daily plan (no alarm).
@@ -16095,7 +16361,7 @@ CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260816-b12@barfocus.dianne
+UID:barfocus-20260816-b17@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260816T190000
 DTEND;TZID=Asia/Manila:20260816T191500
@@ -16204,13 +16470,14 @@ UID:barfocus-20260817-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260817T074500
 DTEND;TZID=Asia/Manila:20260817T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -16352,13 +16619,14 @@ UID:barfocus-20260817-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260817T183000
 DTEND;TZID=Asia/Manila:20260817T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -16503,13 +16771,14 @@ UID:barfocus-20260818-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260818T074500
 DTEND;TZID=Asia/Manila:20260818T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -16651,13 +16920,14 @@ UID:barfocus-20260818-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260818T183000
 DTEND;TZID=Asia/Manila:20260818T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -16802,13 +17072,14 @@ UID:barfocus-20260819-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260819T074500
 DTEND;TZID=Asia/Manila:20260819T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -16950,13 +17221,14 @@ UID:barfocus-20260819-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260819T183000
 DTEND;TZID=Asia/Manila:20260819T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -17101,13 +17373,14 @@ UID:barfocus-20260820-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260820T074500
 DTEND;TZID=Asia/Manila:20260820T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -17249,13 +17522,14 @@ UID:barfocus-20260820-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260820T183000
 DTEND;TZID=Asia/Manila:20260820T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -17400,13 +17674,14 @@ UID:barfocus-20260821-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260821T074500
 DTEND;TZID=Asia/Manila:20260821T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -17548,13 +17823,14 @@ UID:barfocus-20260821-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260821T183000
 DTEND;TZID=Asia/Manila:20260821T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -17864,41 +18140,78 @@ END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260823-b00@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260823T053000
-DTEND;TZID=Asia/Manila:20260823T060000
+DTSTART;TZID=Asia/Manila:20260823T050000
+DTEND;TZID=Asia/Manila:20260823T051000
 SUMMARY:Wake · Morning Offering
-DESCRIPTION:sleep in ~1.5 hrs  Part of your daily plan (no alarm).
+DESCRIPTION:one hour of sleep-in kept  Part of your daily plan (no alarm).
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260823-b01@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260823T060000
-DTEND;TZID=Asia/Manila:20260823T062000
-SUMMARY:Mental prayer
-DESCRIPTION:Part of your daily plan (no alarm).
+DTSTART;TZID=Asia/Manila:20260823T050000
+DTEND;TZID=Asia/Manila:20260823T051500
+SUMMARY:Bwelo
+DESCRIPTION:coffee · get your bearings  Part of your daily plan (no alarm)
+ .
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260823-b02@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260823T062000
-DTEND;TZID=Asia/Manila:20260823T090000
-SUMMARY:Light Q&A / weak-area review
-DESCRIPTION:~2 hrs\, gentle  Study block — turn your Study Focus on for t
- his one.
+DTSTART;TZID=Asia/Manila:20260823T051500
+DTEND;TZID=Asia/Manila:20260823T053000
+SUMMARY:Mental prayer
+DESCRIPTION:15 min  Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260823-b03@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260823T053000
+DTEND;TZID=Asia/Manila:20260823T073000
+SUMMARY:REVIEWER — today's topic
+DESCRIPTION:read → close book → recall  Study block — turn your Study
+  Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / weak-area review
+DESCRIPTION:REVIEWER — today's topic
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260823-b03@barfocus.dianne
+UID:barfocus-20260823-b04@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260823T073000
+DTEND;TZID=Asia/Manila:20260823T080000
+SUMMARY:Breakfast
+DESCRIPTION:Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260823-b05@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260823T080000
+DTEND;TZID=Asia/Manila:20260823T090000
+SUMMARY:REVIEWER — continue
+DESCRIPTION:short block\; leave for Mass unhurried  Study block — turn yo
+ ur Study Focus on for this one.
+CATEGORIES:STUDY
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:REVIEWER — continue
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260823-b06@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260823T090000
 DTEND;TZID=Asia/Manila:20260823T103000
@@ -17909,22 +18222,23 @@ CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260823-b04@barfocus.dianne
+UID:barfocus-20260823-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260823T103000
 DTEND;TZID=Asia/Manila:20260823T120000
-SUMMARY:Anki + light reading
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:BAR Q&A — today's topic\, timed
+DESCRIPTION:~12 min/question\, ALAC format  Study block — turn your Study
+  Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anki + light reading
+DESCRIPTION:BAR Q&A — today's topic\, timed
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260823-b05@barfocus.dianne
+UID:barfocus-20260823-b08@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260823T120000
 DTEND;TZID=Asia/Manila:20260823T121000
@@ -17934,46 +18248,11 @@ CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260823-b06@barfocus.dianne
-DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260823T120000
-DTEND;TZID=Asia/Manila:20260823T133000
-SUMMARY:Relaxed lunch
-DESCRIPTION:Part of your daily plan (no alarm).
-CATEGORIES:ROUTINE
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:barfocus-20260823-b07@barfocus.dianne
-DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260823T133000
-DTEND;TZID=Asia/Manila:20260823T153000
-SUMMARY:Massage @ Cedar Wellness Spa
-DESCRIPTION:2 hrs  Part of your daily plan (no alarm).
-CATEGORIES:ROUTINE
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:barfocus-20260823-b08@barfocus.dianne
-DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260823T153000
-DTEND;TZID=Asia/Manila:20260823T170000
-SUMMARY:Weekly review & planning + Rosary
-DESCRIPTION:Study block — turn your Study Focus on for this one.
-CATEGORIES:STUDY
-TRANSP:OPAQUE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Weekly review & planning + Rosary
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:barfocus-20260823-b09@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260823T170000
-DTEND;TZID=Asia/Manila:20260823T180000
-SUMMARY:Lighter exercise (walk)
+DTSTART;TZID=Asia/Manila:20260823T120000
+DTEND;TZID=Asia/Manila:20260823T130000
+SUMMARY:Relaxed lunch
 DESCRIPTION:Part of your daily plan (no alarm).
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
@@ -17981,17 +18260,80 @@ END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260823-b10@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260823T180000
-DTEND;TZID=Asia/Manila:20260823T183000
-SUMMARY:Light dinner
-DESCRIPTION:Part of your daily plan (no alarm).
+DTSTART;TZID=Asia/Manila:20260823T130000
+DTEND;TZID=Asia/Manila:20260823T133000
+SUMMARY:Rosary
+DESCRIPTION:pray while walking  Part of your daily plan (no alarm).
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260823-b11@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260823T183000
+DTSTART;TZID=Asia/Manila:20260823T133000
+DTEND;TZID=Asia/Manila:20260823T154500
+SUMMARY:Massage @ Cedar Wellness Spa
+DESCRIPTION:2 hrs — non-negotiable recovery  Part of your daily plan (no 
+ alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260823-b12@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260823T154500
+DTEND;TZID=Asia/Manila:20260823T164500
+SUMMARY:ANKI
+DESCRIPTION:hard cap 60 min — the timer wins  Study block — turn your S
+ tudy Focus on for this one.
+CATEGORIES:STUDY
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ANKI
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260823-b13@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260823T164500
+DTEND;TZID=Asia/Manila:20260823T173000
+SUMMARY:Weekly review & planning
+DESCRIPTION:error log · Coverage 'shaky' marks · back up progress · plan
+  the week  Study block — turn your Study Focus on for this one.
+CATEGORIES:STUDY
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Weekly review & planning
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260823-b14@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260823T173000
+DTEND;TZID=Asia/Manila:20260823T181500
+SUMMARY:Lighter exercise (walk)
+DESCRIPTION:Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260823-b15@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260823T181500
+DTEND;TZID=Asia/Manila:20260823T184500
+SUMMARY:Light dinner
+DESCRIPTION:Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260823-b16@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260823T184500
 DTEND;TZID=Asia/Manila:20260823T190000
 SUMMARY:Spiritual reading + lay out Monday materials
 DESCRIPTION:Part of your daily plan (no alarm).
@@ -17999,7 +18341,7 @@ CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260823-b12@barfocus.dianne
+UID:barfocus-20260823-b17@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260823T190000
 DTEND;TZID=Asia/Manila:20260823T191500
@@ -18108,13 +18450,14 @@ UID:barfocus-20260824-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260824T074500
 DTEND;TZID=Asia/Manila:20260824T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -18256,13 +18599,14 @@ UID:barfocus-20260824-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260824T183000
 DTEND;TZID=Asia/Manila:20260824T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -18407,13 +18751,14 @@ UID:barfocus-20260825-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260825T074500
 DTEND;TZID=Asia/Manila:20260825T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -18555,13 +18900,14 @@ UID:barfocus-20260825-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260825T183000
 DTEND;TZID=Asia/Manila:20260825T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -18706,13 +19052,14 @@ UID:barfocus-20260826-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260826T074500
 DTEND;TZID=Asia/Manila:20260826T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -18854,13 +19201,14 @@ UID:barfocus-20260826-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260826T183000
 DTEND;TZID=Asia/Manila:20260826T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -19005,13 +19353,14 @@ UID:barfocus-20260827-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260827T074500
 DTEND;TZID=Asia/Manila:20260827T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -19153,13 +19502,14 @@ UID:barfocus-20260827-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260827T183000
 DTEND;TZID=Asia/Manila:20260827T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -19304,13 +19654,14 @@ UID:barfocus-20260828-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260828T074500
 DTEND;TZID=Asia/Manila:20260828T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -19452,13 +19803,14 @@ UID:barfocus-20260828-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260828T183000
 DTEND;TZID=Asia/Manila:20260828T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -19768,41 +20120,78 @@ END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260830-b00@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260830T053000
-DTEND;TZID=Asia/Manila:20260830T060000
+DTSTART;TZID=Asia/Manila:20260830T050000
+DTEND;TZID=Asia/Manila:20260830T051000
 SUMMARY:Wake · Morning Offering
-DESCRIPTION:sleep in ~1.5 hrs  Part of your daily plan (no alarm).
+DESCRIPTION:one hour of sleep-in kept  Part of your daily plan (no alarm).
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260830-b01@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260830T060000
-DTEND;TZID=Asia/Manila:20260830T062000
-SUMMARY:Mental prayer
-DESCRIPTION:Part of your daily plan (no alarm).
+DTSTART;TZID=Asia/Manila:20260830T050000
+DTEND;TZID=Asia/Manila:20260830T051500
+SUMMARY:Bwelo
+DESCRIPTION:coffee · get your bearings  Part of your daily plan (no alarm)
+ .
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260830-b02@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260830T062000
-DTEND;TZID=Asia/Manila:20260830T090000
-SUMMARY:Light Q&A / weak-area review
-DESCRIPTION:~2 hrs\, gentle  Study block — turn your Study Focus on for t
- his one.
+DTSTART;TZID=Asia/Manila:20260830T051500
+DTEND;TZID=Asia/Manila:20260830T053000
+SUMMARY:Mental prayer
+DESCRIPTION:15 min  Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260830-b03@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260830T053000
+DTEND;TZID=Asia/Manila:20260830T073000
+SUMMARY:REVIEWER — today's topic
+DESCRIPTION:read → close book → recall  Study block — turn your Study
+  Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / weak-area review
+DESCRIPTION:REVIEWER — today's topic
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260830-b03@barfocus.dianne
+UID:barfocus-20260830-b04@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260830T073000
+DTEND;TZID=Asia/Manila:20260830T080000
+SUMMARY:Breakfast
+DESCRIPTION:Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260830-b05@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260830T080000
+DTEND;TZID=Asia/Manila:20260830T090000
+SUMMARY:REVIEWER — continue
+DESCRIPTION:short block\; leave for Mass unhurried  Study block — turn yo
+ ur Study Focus on for this one.
+CATEGORIES:STUDY
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:REVIEWER — continue
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260830-b06@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260830T090000
 DTEND;TZID=Asia/Manila:20260830T103000
@@ -19813,22 +20202,23 @@ CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260830-b04@barfocus.dianne
+UID:barfocus-20260830-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260830T103000
 DTEND;TZID=Asia/Manila:20260830T120000
-SUMMARY:Anki + light reading
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:BAR Q&A — today's topic\, timed
+DESCRIPTION:~12 min/question\, ALAC format  Study block — turn your Study
+  Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Anki + light reading
+DESCRIPTION:BAR Q&A — today's topic\, timed
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260830-b05@barfocus.dianne
+UID:barfocus-20260830-b08@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260830T120000
 DTEND;TZID=Asia/Manila:20260830T121000
@@ -19838,46 +20228,11 @@ CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260830-b06@barfocus.dianne
-DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260830T120000
-DTEND;TZID=Asia/Manila:20260830T133000
-SUMMARY:Relaxed lunch
-DESCRIPTION:Part of your daily plan (no alarm).
-CATEGORIES:ROUTINE
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:barfocus-20260830-b07@barfocus.dianne
-DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260830T133000
-DTEND;TZID=Asia/Manila:20260830T153000
-SUMMARY:Massage @ Cedar Wellness Spa
-DESCRIPTION:2 hrs  Part of your daily plan (no alarm).
-CATEGORIES:ROUTINE
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:barfocus-20260830-b08@barfocus.dianne
-DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260830T153000
-DTEND;TZID=Asia/Manila:20260830T170000
-SUMMARY:Weekly review & planning + Rosary
-DESCRIPTION:Study block — turn your Study Focus on for this one.
-CATEGORIES:STUDY
-TRANSP:OPAQUE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Weekly review & planning + Rosary
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:barfocus-20260830-b09@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260830T170000
-DTEND;TZID=Asia/Manila:20260830T180000
-SUMMARY:Lighter exercise (walk)
+DTSTART;TZID=Asia/Manila:20260830T120000
+DTEND;TZID=Asia/Manila:20260830T130000
+SUMMARY:Relaxed lunch
 DESCRIPTION:Part of your daily plan (no alarm).
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
@@ -19885,17 +20240,80 @@ END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260830-b10@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260830T180000
-DTEND;TZID=Asia/Manila:20260830T183000
-SUMMARY:Light dinner
-DESCRIPTION:Part of your daily plan (no alarm).
+DTSTART;TZID=Asia/Manila:20260830T130000
+DTEND;TZID=Asia/Manila:20260830T133000
+SUMMARY:Rosary
+DESCRIPTION:pray while walking  Part of your daily plan (no alarm).
 CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:barfocus-20260830-b11@barfocus.dianne
 DTSTAMP:20260618T000000Z
-DTSTART;TZID=Asia/Manila:20260830T183000
+DTSTART;TZID=Asia/Manila:20260830T133000
+DTEND;TZID=Asia/Manila:20260830T154500
+SUMMARY:Massage @ Cedar Wellness Spa
+DESCRIPTION:2 hrs — non-negotiable recovery  Part of your daily plan (no 
+ alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260830-b12@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260830T154500
+DTEND;TZID=Asia/Manila:20260830T164500
+SUMMARY:ANKI
+DESCRIPTION:hard cap 60 min — the timer wins  Study block — turn your S
+ tudy Focus on for this one.
+CATEGORIES:STUDY
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ANKI
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260830-b13@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260830T164500
+DTEND;TZID=Asia/Manila:20260830T173000
+SUMMARY:Weekly review & planning
+DESCRIPTION:error log · Coverage 'shaky' marks · back up progress · plan
+  the week  Study block — turn your Study Focus on for this one.
+CATEGORIES:STUDY
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Weekly review & planning
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260830-b14@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260830T173000
+DTEND;TZID=Asia/Manila:20260830T181500
+SUMMARY:Lighter exercise (walk)
+DESCRIPTION:Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260830-b15@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260830T181500
+DTEND;TZID=Asia/Manila:20260830T184500
+SUMMARY:Light dinner
+DESCRIPTION:Part of your daily plan (no alarm).
+CATEGORIES:ROUTINE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:barfocus-20260830-b16@barfocus.dianne
+DTSTAMP:20260618T000000Z
+DTSTART;TZID=Asia/Manila:20260830T184500
 DTEND;TZID=Asia/Manila:20260830T190000
 SUMMARY:Spiritual reading + lay out Monday materials
 DESCRIPTION:Part of your daily plan (no alarm).
@@ -19903,7 +20321,7 @@ CATEGORIES:ROUTINE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:barfocus-20260830-b12@barfocus.dianne
+UID:barfocus-20260830-b17@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260830T190000
 DTEND;TZID=Asia/Manila:20260830T191500
@@ -20012,13 +20430,14 @@ UID:barfocus-20260831-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260831T074500
 DTEND;TZID=Asia/Manila:20260831T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -20160,13 +20579,14 @@ UID:barfocus-20260831-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260831T183000
 DTEND;TZID=Asia/Manila:20260831T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -20311,13 +20731,14 @@ UID:barfocus-20260901-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260901T074500
 DTEND;TZID=Asia/Manila:20260901T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -20459,13 +20880,14 @@ UID:barfocus-20260901-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260901T183000
 DTEND;TZID=Asia/Manila:20260901T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -20610,13 +21032,14 @@ UID:barfocus-20260902-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260902T074500
 DTEND;TZID=Asia/Manila:20260902T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -20758,13 +21181,14 @@ UID:barfocus-20260902-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260902T183000
 DTEND;TZID=Asia/Manila:20260902T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -20909,13 +21333,14 @@ UID:barfocus-20260903-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260903T074500
 DTEND;TZID=Asia/Manila:20260903T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -21057,13 +21482,14 @@ UID:barfocus-20260903-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260903T183000
 DTEND;TZID=Asia/Manila:20260903T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -21208,13 +21634,14 @@ UID:barfocus-20260904-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260904T074500
 DTEND;TZID=Asia/Manila:20260904T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -21356,13 +21783,14 @@ UID:barfocus-20260904-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260904T183000
 DTEND;TZID=Asia/Manila:20260904T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -21823,13 +22251,14 @@ UID:barfocus-20260907-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260907T074500
 DTEND;TZID=Asia/Manila:20260907T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -21971,13 +22400,14 @@ UID:barfocus-20260907-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260907T183000
 DTEND;TZID=Asia/Manila:20260907T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -22122,13 +22552,14 @@ UID:barfocus-20260908-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260908T074500
 DTEND;TZID=Asia/Manila:20260908T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -22270,13 +22701,14 @@ UID:barfocus-20260908-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260908T183000
 DTEND;TZID=Asia/Manila:20260908T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -22492,13 +22924,14 @@ UID:barfocus-20260910-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260910T074500
 DTEND;TZID=Asia/Manila:20260910T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -22640,13 +23073,14 @@ UID:barfocus-20260910-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260910T183000
 DTEND;TZID=Asia/Manila:20260910T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -22791,13 +23225,14 @@ UID:barfocus-20260911-b07@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260911T074500
 DTEND;TZID=Asia/Manila:20260911T094500
-SUMMARY:REVIEWER — continue + build recall sheets
+SUMMARY:REVIEWER — continue · end with a 10-min closed-book recall sheet
 DESCRIPTION:Study block — turn your Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:REVIEWER — continue + build recall sheets
+DESCRIPTION:REVIEWER — continue · end with a 10-min closed-book recall s
+ heet
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -22939,13 +23374,14 @@ UID:barfocus-20260911-b19@barfocus.dianne
 DTSTAMP:20260618T000000Z
 DTSTART;TZID=Asia/Manila:20260911T183000
 DTEND;TZID=Asia/Manila:20260911T190000
-SUMMARY:Light Q&A / polish recall sheets
-DESCRIPTION:Study block — turn your Study Focus on for this one.
+SUMMARY:Light Q&A — Tue & Thu: Civil Q&A-first
+DESCRIPTION:keep the 20% subject warm · error log  Study block — turn yo
+ ur Study Focus on for this one.
 CATEGORIES:STUDY
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Light Q&A / polish recall sheets
+DESCRIPTION:Light Q&A — Tue & Thu: Civil Q&A-first
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
